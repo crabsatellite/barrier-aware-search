@@ -1,123 +1,29 @@
-# Barrier-Aware Search
+# When covariance moves parameters without changing predictions
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19489233.svg)](https://doi.org/10.5281/zenodo.19489233)
+This repository contains a new audit of the five-input benchmark and paired experiments on covariance adaptation. The [earlier study](https://doi.org/10.5281/zenodo.19489234) reported a large coefficient share as evidence of irreversible loss of feasibility. The stored records do not support that inference. Use the new results below for the measurement and displacement questions. The [historical code and materials](https://github.com/crabsatellite/barrier-aware-search/tree/724ea08d7b81aa1aa70497f579d64a2efdb768f1) remain available.
 
-Replication code and experimental data for:
+## Results and their limits
 
-> **Cross-Dimensional Covariance Adaptation Induces Irreversible Drift Toward Deceptive Attractors in Barrier-Constrained Search**
->
-> Alex Chengyu Li, 2026. DOI: [10.5281/zenodo.19489233](https://doi.org/10.5281/zenodo.19489233)
+- An [exhaustive orbit check](src/orbit_audit.cpp) covers all 4,294,967,296 tables without overlap. With the complete representative median, an orbit-invariant decision has density at least 0.44914. The historical fixed subsample has a different sharp lower bound, about 0.007304. Neither bound describes every fitted non-invariant score.
+- A [matched reconstruction](src/matched_median.py) recovers all 90 archived density counts using the historical subsample. With the archived matrices 57 pass the density check. Applying the same feature function on both sides gives zero at those frozen parameters. The [complete-median comparison](src/fixed_audit.py) gives 44 and zero. These counts are for one constraint only. See also the [column-scale controls](src/column8.py).
+- In [eight paired panels](src/paired.py), retaining cross-covariance increased the terminal squared projection of the mean onto redundant directions. With the full penalty the difference is primarily [alignment with the starting mean](src/displacement.py). None of the [fork means](src/fork_check.py) qualified as a feasible recovery start. No irreversibility claim follows.
+- [Design fixed before the new panel runs](experiments/paired-design.md), [paired results](data/paired-summary.json), [traces](data/trajectories.json.gz), [follow-up calculation](src/followup.py), [follow-up results](data/followup.json), [local algebra checks](src/TransportChecks.lean). The follow-up and displacement analysis were added after the primary run.
 
-## Overview
+## Reproduction
 
-This repository documents **covariance-induced irreversible drift**, a failure mode of CMA-ES in constrained optimization. On a barrier-constrained search problem with a non-smooth objective and binary feasibility constraints, full CMA-ES progressively amplifies redundant parameter dimensions through cross-dimensional covariance adaptation, trading constraint feasibility for marginal objective improvement.
+Use a little-endian Linux host, Python 3.11, NumPy 1.24.2, OpenBLAS and a C++17 compiler named `g++`. Keep Python assertions enabled. The CPU path does not require torch or a GPU. The four input files are already included. [audit_core.py](src/audit_core.py) verifies their SHA-256 hashes before loading them and uses the original CPU feature and optimizer routines. Run at the repository root.
 
-Key findings (30-seed controlled comparison):
-- Full CMA-ES drifts in **73%** of runs vs. 43% (sep-CMA-ES) and 16% (isotropic ES)
-- Drift is **irreversible**: full CMA-ES escapes in only 1/10 trials; sep-CMA-ES in 5/5
-- Drift separation is **monotonically non-decreasing** in population size, reaching complete separation (100% vs. 0%) at lambda=200
-
-## Repository Structure
-
-```
-barrier-aware-search/
-├── src/                    # Core modules
-│   ├── search.py           # CMA-ES with barrier constraints
-│   ├── measures.py         # Parameterized complexity measures
-│   ├── dynamics.py         # Drift dynamics analysis
-│   ├── mechanism.py        # Causal mechanism chain
-│   ├── robustness.py       # Robustness checks
-│   ├── barriers/           # Barrier constraint oracles
-│   │   ├── natural_proof.py
-│   │   ├── relativization.py
-│   │   └── algebrization.py
-│   └── ...
-├── experiments/            # Experiment scripts
-│   ├── exp_30seed.py       # 30-seed cross-optimizer comparison
-│   ├── exp_ablation.py     # Structural condition ablations
-│   ├── exp_lambda_escape.py # Population scaling + escape attempts
-│   ├── exp_mitigation.py   # Adaptive mitigation experiment
-│   └── ...
-├── data/                   # Raw experimental results
-│   └── jmlr_revision/      # 30-seed controlled comparison data (JSON)
-├── figures/                # Generated visualizations (PDF)
-├── logs/                   # Execution logs
-├── checkpoints/            # CMA-ES state snapshots
-├── configs/
-│   └── default.json        # Default experiment configuration
-└── paper/                  # LaTeX source and build script
-    ├── covariance_drift_ecj.tex
-    ├── references.bib
-    └── build.bat
+```sh
+python3 -B src/verify_revision.py
+python3 -B src/verify_revision.py --rebuild
 ```
 
-## Requirements
+The first command checks report counts and consistency. The second rebuilds the outputs in temporary storage. It includes a 512 MiB orbit bitset and up to six single-threaded workers. For bit-level comparisons of the nine reports on matching platforms use `--strict` instead of `--rebuild`. Linear algebra and compression libraries can affect exact outputs. Tests apply to the reconstructed benchmark. They do not certify the original response labels or the interpretation of a heuristic constraint as a complexity-theoretic barrier.
 
-- Python 3.10+
-- Dependencies: `pip install -r requirements.txt`
+## Local proof checks
 
-The experiments require precomputed Boolean function features (`data/search_features.npz`, included).
-
-## Reproducing Results
-
-### Full 30-seed replication
-
-```bash
-cd src
-python -m experiments.run_all
-```
-
-This runs all experiments sequentially (cross-optimizer comparison, ablations, lambda scaling, escape attempts, adaptive mitigation). Total runtime is approximately 48 hours on an RTX 3090 + i7-12700K.
-
-### Individual experiments
-
-```bash
-python -m experiments.exp_30seed          # Cross-optimizer comparison
-python -m experiments.exp_ablation        # C1 (MSE) and C3 (soft penalty) ablations
-python -m experiments.exp_lambda_escape   # Population scaling + escape attempts
-python -m experiments.exp_mitigation      # Adaptive switching mitigation
-```
-
-### Verifying paper claims against raw data
-
-```bash
-cd paper
-python verify_claims.py
-python verify_final.py
-```
-
-Both scripts verify every numerical claim in the paper against the JSON result files and report any discrepancies.
-
-### Building the paper
-
-```bash
-cd paper
-build.bat
-```
-
-Produces `covariance_drift_ecj.pdf`.
-
-## Experimental Domain
-
-The search domain is Boolean function complexity measures that predict circuit size while satisfying three complexity-theoretic barrier constraints (Natural Proofs, Relativization, Algebrization). The domain combines:
-
-1. A non-smooth, rank-based objective (Spearman correlation)
-2. High-dimensional quadratic parameter interactions
-3. Discontinuous binary constraint boundaries
+Use Lean 4.30.0-rc2 with [Mathlib at defda893](https://github.com/leanprover-community/mathlib4/tree/defda893c008015592dbbf4e7d7c00a58aa62745). Inside a Lake environment providing that revision, run `lake env lean --trust=0 /absolute/path/to/src/TransportChecks.lean`. The final queries print the axiom dependencies of the named lemmas. These checks cover specific mathematical steps. They do not formalize the whole paper or certify the experimental programs.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
-
-## Citation
-
-```bibtex
-@misc{li2026covariance,
-  title={Cross-Dimensional Covariance Adaptation Induces Irreversible Drift
-         Toward Deceptive Attractors in Barrier-Constrained Search},
-  author={Li, Alex Chengyu},
-  year={2026},
-  doi={10.5281/zenodo.19489233},
-  note={Preprint}
-}
-```
+The code is available under the [MIT license](LICENSE).

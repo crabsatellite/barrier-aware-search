@@ -1,0 +1,258 @@
+[
+  {
+    "checkpoint": "7f340349d0f78b1819c6d13176b826ad71480fd959c2314907b2b45f260c455a",
+    "density": 0.4365234375,
+    "feasible": false,
+    "proxy": 0.5533920211315634,
+    "r2": 0.7740307138284123,
+    "seed": 60201
+  },
+  {
+    "checkpoint": "5eae5193a4b013c7fe8552c0a23d20080de12858784112d1fed62fcb9829edfe",
+    "density": 0.470703125,
+    "feasible": false,
+    "proxy": 0.508803648891286,
+    "r2": 0.7682586692986237,
+    "seed": 60202
+  },
+  {
+    "checkpoint": "57a623416c040883f3af79357d3739981984ec291b8aea320b4a2e3273a27971",
+    "density": 0.455078125,
+    "feasible": false,
+    "proxy": 0.5333917347341257,
+    "r2": 0.7627435960019773,
+    "seed": 60203
+  },
+  {
+    "checkpoint": "8678d76bb267e076d236b77e6bf95896e98ef797ae51b0d07942c7099b8b1ef7",
+    "density": 0.458984375,
+    "feasible": false,
+    "proxy": 0.5030160411442843,
+    "r2": 0.8162200211566555,
+    "seed": 60204
+  },
+  {
+    "checkpoint": "30632b8f9e8ee8305420445135980074df0227d90b4a703a493ac7207f78b8be",
+    "density": 0.4990234375,
+    "feasible": false,
+    "proxy": 0.4549616964363311,
+    "r2": 0.741751436230778,
+    "seed": 60205
+  },
+  {
+    "checkpoint": "d687fa1746345162d2586a328e83cded32cb8694ed9187c95207de931eac61a9",
+    "density": 0.4130859375,
+    "feasible": false,
+    "proxy": 0.5135333608702836,
+    "r2": 0.7752925502042016,
+    "seed": 60206
+  },
+  {
+    "checkpoint": "51b5c6e5b0581d7788cef0a73a137c14d88d849bd939a37fff37ce360b5ceb96",
+    "density": 0.45703125,
+    "feasible": false,
+    "proxy": 0.47652691734011654,
+    "r2": 0.718575647613096,
+    "seed": 60207
+  },
+  {
+    "checkpoint": "0fc98e7633592bda856a0c8275399917dac8efe273bcaf8b237f5ce9ffc68b59",
+    "density": 0.4794921875,
+    "feasible": false,
+    "proxy": 0.4704056120940777,
+    "r2": 0.7324512449713336,
+    "seed": 60208
+  },
+  {
+    "checkpoint": "bd67855ddc772c0ce407058b235c7677d6369286f135a3b8b16145348ff0f722",
+    "density": 0.40234375,
+    "feasible": false,
+    "proxy": 0.5323735493471861,
+    "r2": 0.786527473215562,
+    "seed": 60209
+  },
+  {
+    "checkpoint": "c68c36192707a259c80273ce5b047b3b905daa3f442c50f41cc5bffcff68b907",
+    "density": 0.3203125,
+    "feasible": false,
+    "proxy": 0.49894844180883724,
+    "r2": 0.7896403674793758,
+    "seed": 60210
+  },
+  {
+    "checkpoint": "363d063420753fbfc521e1e5e3ad94ba1bf895afbd526e188c6ae4277acb5f73",
+    "density": 0.4990234375,
+    "feasible": false,
+    "proxy": 0.5114714613370753,
+    "r2": 0.7926353972729949,
+    "seed": 60211
+  },
+  {
+    "checkpoint": "4edffb594fc91c7bd28445438327a5b1a797019f3f42d62e04d730538b347524",
+    "density": 0.4345703125,
+    "feasible": false,
+    "proxy": 0.5320324041956179,
+    "r2": 0.7744333314998751,
+    "seed": 60212
+  },
+  {
+    "checkpoint": "377d329648924f4a74fe4d9fd6feba0f8ae3cf6475ad0c53d63ef7c821ea063a",
+    "density": 0.4169921875,
+    "feasible": false,
+    "proxy": 0.5242802468542139,
+    "r2": 0.7660212108301826,
+    "seed": 60213
+  },
+  {
+    "checkpoint": "e208a6814b70922add956333c7d436f753be4fba1c94e0bd5e83196d1cf990cd",
+    "density": 0.359375,
+    "feasible": false,
+    "proxy": 0.5368558520266034,
+    "r2": 0.7958453659810565,
+    "seed": 60214
+  },
+  {
+    "checkpoint": "149798fe350273e21e53487a10a12e5a147e55cecfb820b91220314c54ee24b6",
+    "density": 0.380859375,
+    "feasible": false,
+    "proxy": 0.5275654929123809,
+    "r2": 0.7623338077742503,
+    "seed": 60215
+  },
+  {
+    "checkpoint": "93c485422e28f898f3211abe9ef8eebe95719d64918b5d0f0b6365dcb1e20f50",
+    "density": 0.466796875,
+    "feasible": false,
+    "proxy": 0.5230268401401817,
+    "r2": 0.7708872998954246,
+    "seed": 60216
+  },
+  {
+    "checkpoint": "c1d9f23653baff4a68764a2adce5095993b9d49ab074d22535053fe800b2cb72",
+    "density": 0.4765625,
+    "feasible": false,
+    "proxy": 0.5449095920601481,
+    "r2": 0.7744087495226584,
+    "seed": 60217
+  },
+  {
+    "checkpoint": "69896010e311fc6332a8d89ff43c9a179b3401f246f967ff496a6df46bf0dae3",
+    "density": 0.4814453125,
+    "feasible": false,
+    "proxy": 0.5175695982187501,
+    "r2": 0.7780434037164224,
+    "seed": 60218
+  },
+  {
+    "checkpoint": "23a169a0512776ec394627230bbca7214ef7669259af0a0f7237ee3608478aa5",
+    "density": 0.390625,
+    "feasible": false,
+    "proxy": 0.5278983484676091,
+    "r2": 0.7816540260910172,
+    "seed": 60219
+  },
+  {
+    "checkpoint": "399e0c8b4424854269ae473f1fb28a9faba7900d00831ddbf4f400fce4547a85",
+    "density": 0.4345703125,
+    "feasible": false,
+    "proxy": 0.4769087789377062,
+    "r2": 0.7914999518927407,
+    "seed": 60220
+  },
+  {
+    "checkpoint": "32f78652c847efce8b5bbba02c878c85d49bce47ef47e8b426e3d61bfc63b031",
+    "density": 0.5146484375,
+    "feasible": false,
+    "proxy": 0.536963512533685,
+    "r2": 0.7473522759665336,
+    "seed": 60221
+  },
+  {
+    "checkpoint": "b88478d4c8c44afce07498558db2702dc214e4ffc5d94770a9bf3b45f02ef496",
+    "density": 0.521484375,
+    "feasible": false,
+    "proxy": 0.5112561051732253,
+    "r2": 0.7918527507368136,
+    "seed": 60222
+  },
+  {
+    "checkpoint": "5fa2eaa4d464467fa4326b4e9e5cef967f92bb5990cdbecce1675a97af035197",
+    "density": 0.462890625,
+    "feasible": false,
+    "proxy": 0.521754310548174,
+    "r2": 0.7336959693754432,
+    "seed": 60223
+  },
+  {
+    "checkpoint": "a59b2c60e70d1e1c9a1a34c2dee1e35b9e7fb952abb311f6ad4e3d33217f452e",
+    "density": 0.4921875,
+    "feasible": false,
+    "proxy": 0.5080972105367206,
+    "r2": 0.7560219777875623,
+    "seed": 60224
+  },
+  {
+    "checkpoint": "f193a5acca262b63fc4627c4ae319d04615c09f8b2a39e20862dfcc85e5bd888",
+    "density": 0.578125,
+    "feasible": false,
+    "proxy": 0.48239737138821565,
+    "r2": 0.7705903148523794,
+    "seed": 60225
+  },
+  {
+    "checkpoint": "67071dd2c5678a53a4b8520a1490e6cd211bd929020e5685bf9375586afc8020",
+    "density": 0.552734375,
+    "feasible": false,
+    "proxy": 0.4756425483144226,
+    "r2": 0.7842506101862445,
+    "seed": 60226
+  },
+  {
+    "checkpoint": "4739a4aa1877d2807479edd5a0d804b814cdc3b2572df31a8dbdf8eb9622d7b1",
+    "density": 0.482421875,
+    "feasible": false,
+    "proxy": 0.4767627133311077,
+    "r2": 0.7489811157642279,
+    "seed": 60227
+  },
+  {
+    "checkpoint": "c7edeb072b7b53cbcf60acb721619acc92686dd3cad924c19cef9064143abf94",
+    "density": 0.4775390625,
+    "feasible": false,
+    "proxy": 0.4661324255474207,
+    "r2": 0.7718209214005943,
+    "seed": 60228
+  },
+  {
+    "checkpoint": "9769ff2d3957000641ab165ab410c0129880ace9fcc7bb752f0ece5113e0e344",
+    "density": 0.4306640625,
+    "feasible": false,
+    "proxy": 0.49779324470964526,
+    "r2": 0.8215856377438739,
+    "seed": 60229
+  },
+  {
+    "checkpoint": "d25d44c68d2db409740f6c4a8cac08a9d2b45fe67afc498ab9d35eb19e9946e1",
+    "density": 0.453125,
+    "feasible": false,
+    "proxy": 0.5090140559258951,
+    "r2": 0.8054396415314545,
+    "seed": 60230
+  },
+  {
+    "checkpoint": "765815d522adf655a18a8eec29720c9adc3809e621ed525b33d46ac67c16818d",
+    "density": 0.4033203125,
+    "feasible": false,
+    "proxy": 0.4877425434368639,
+    "r2": 0.8324849826643935,
+    "seed": 60231
+  },
+  {
+    "checkpoint": "418a2bac245df84e8a9dd3c00fdde28ebce0b717a7e02bce2d3c0862f6cd44a7",
+    "density": 0.3779296875,
+    "feasible": false,
+    "proxy": 0.5050793208839025,
+    "r2": 0.8344788389563162,
+    "seed": 60232
+  }
+]

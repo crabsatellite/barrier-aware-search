@@ -1,0 +1,5986 @@
+{
+  "column8": [
+    {
+      "count42": 270,
+      "cut": 7.598695453276444,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 1
+    },
+    {
+      "count42": 2015,
+      "cut": 48.29925189937485,
+      "group": "full",
+      "representatives": 308090,
+      "seed": 2
+    },
+    {
+      "count42": 10000,
+      "cut": 0.38669417722002997,
+      "group": "full",
+      "representatives": 308070,
+      "seed": 3
+    },
+    {
+      "count42": 10000,
+      "cut": 0.6894705144829685,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 4
+    },
+    {
+      "count42": 222,
+      "cut": 3.872254878127203,
+      "group": "full",
+      "representatives": 308139,
+      "seed": 5
+    },
+    {
+      "count42": 464,
+      "cut": 4.408594148519554,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 6
+    },
+    {
+      "count42": 259,
+      "cut": 7.855407383885456,
+      "group": "full",
+      "representatives": 308070,
+      "seed": 7
+    },
+    {
+      "count42": 454,
+      "cut": 6.114009746882081,
+      "group": "full",
+      "representatives": 308068,
+      "seed": 8
+    },
+    {
+      "count42": 42,
+      "cut": 5.8111189454394525,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 9
+    },
+    {
+      "count42": 260,
+      "cut": 70.3376890222591,
+      "group": "full",
+      "representatives": 308075,
+      "seed": 10
+    },
+    {
+      "count42": 10000,
+      "cut": 0.3283566787026463,
+      "group": "full",
+      "representatives": 308119,
+      "seed": 11
+    },
+    {
+      "count42": 10000,
+      "cut": 0.1339346193766212,
+      "group": "full",
+      "representatives": 308078,
+      "seed": 12
+    },
+    {
+      "count42": 10000,
+      "cut": 2.066100736368105,
+      "group": "full",
+      "representatives": 308079,
+      "seed": 13
+    },
+    {
+      "count42": 746,
+      "cut": 3.172357764934333,
+      "group": "full",
+      "representatives": 308086,
+      "seed": 14
+    },
+    {
+      "count42": 105,
+      "cut": 52.33886898738588,
+      "group": "full",
+      "representatives": 308077,
+      "seed": 15
+    },
+    {
+      "count42": 605,
+      "cut": 55.44005650460326,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 16
+    },
+    {
+      "count42": 9999,
+      "cut": 0.37851369518359046,
+      "group": "full",
+      "representatives": 308079,
+      "seed": 17
+    },
+    {
+      "count42": 10000,
+      "cut": 0.32927072826192744,
+      "group": "full",
+      "representatives": 308072,
+      "seed": 18
+    },
+    {
+      "count42": 9903,
+      "cut": 1.1773120860332218,
+      "group": "full",
+      "representatives": 308073,
+      "seed": 19
+    },
+    {
+      "count42": 425,
+      "cut": 8.056325875633476,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 20
+    },
+    {
+      "count42": 391,
+      "cut": 7.807483483864347,
+      "group": "full",
+      "representatives": 308075,
+      "seed": 21
+    },
+    {
+      "count42": 10000,
+      "cut": 0.38433536492679965,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 22
+    },
+    {
+      "count42": 10000,
+      "cut": 0.7204806716681242,
+      "group": "full",
+      "representatives": 308109,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 0.42069217563680633,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 24
+    },
+    {
+      "count42": 426,
+      "cut": 5.381584126458181,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 25
+    },
+    {
+      "count42": 489,
+      "cut": 4.672176458021005,
+      "group": "full",
+      "representatives": 308098,
+      "seed": 26
+    },
+    {
+      "count42": 10000,
+      "cut": 0.3816500430348889,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 27
+    },
+    {
+      "count42": 293,
+      "cut": 3.3728338380977316,
+      "group": "full",
+      "representatives": 308072,
+      "seed": 28
+    },
+    {
+      "count42": 230,
+      "cut": 4.197859387858171,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 29
+    },
+    {
+      "count42": 979,
+      "cut": 43.917828410203185,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 30
+    },
+    {
+      "count42": 10000,
+      "cut": 4.375732236458919,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 1
+    },
+    {
+      "count42": 349,
+      "cut": 29.53448883058067,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 2
+    },
+    {
+      "count42": 335,
+      "cut": 28.986139398612472,
+      "group": "sep",
+      "representatives": 308064,
+      "seed": 3
+    },
+    {
+      "count42": 72,
+      "cut": 64.24708067968024,
+      "group": "sep",
+      "representatives": 308066,
+      "seed": 4
+    },
+    {
+      "count42": 352,
+      "cut": 25.896628118045008,
+      "group": "sep",
+      "representatives": 308070,
+      "seed": 5
+    },
+    {
+      "count42": 10000,
+      "cut": 7.3585853662927505,
+      "group": "sep",
+      "representatives": 308072,
+      "seed": 6
+    },
+    {
+      "count42": 314,
+      "cut": 28.855372262776026,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 7
+    },
+    {
+      "count42": 303,
+      "cut": 25.04770106766818,
+      "group": "sep",
+      "representatives": 308076,
+      "seed": 8
+    },
+    {
+      "count42": 10000,
+      "cut": 1.2144509338116873,
+      "group": "sep",
+      "representatives": 308075,
+      "seed": 9
+    },
+    {
+      "count42": 288,
+      "cut": 26.55236260990973,
+      "group": "sep",
+      "representatives": 308067,
+      "seed": 10
+    },
+    {
+      "count42": 231,
+      "cut": 34.42339655616861,
+      "group": "sep",
+      "representatives": 308116,
+      "seed": 11
+    },
+    {
+      "count42": 240,
+      "cut": 32.71459502371255,
+      "group": "sep",
+      "representatives": 308086,
+      "seed": 12
+    },
+    {
+      "count42": 347,
+      "cut": 26.166027797035902,
+      "group": "sep",
+      "representatives": 308090,
+      "seed": 13
+    },
+    {
+      "count42": 10000,
+      "cut": 1.829705789488722,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 14
+    },
+    {
+      "count42": 315,
+      "cut": 26.143104228963768,
+      "group": "sep",
+      "representatives": 308075,
+      "seed": 15
+    },
+    {
+      "count42": 10000,
+      "cut": 2.303730946419926,
+      "group": "sep",
+      "representatives": 308135,
+      "seed": 16
+    },
+    {
+      "count42": 329,
+      "cut": 30.776412634257422,
+      "group": "sep",
+      "representatives": 308107,
+      "seed": 17
+    },
+    {
+      "count42": 10000,
+      "cut": 3.535727781989609,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 18
+    },
+    {
+      "count42": 378,
+      "cut": 27.19185627366653,
+      "group": "sep",
+      "representatives": 308086,
+      "seed": 19
+    },
+    {
+      "count42": 10000,
+      "cut": 0.9430536998064936,
+      "group": "sep",
+      "representatives": 308075,
+      "seed": 20
+    },
+    {
+      "count42": 159,
+      "cut": 75.99397664906128,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 21
+    },
+    {
+      "count42": 126,
+      "cut": 80.72898117289544,
+      "group": "sep",
+      "representatives": 308070,
+      "seed": 22
+    },
+    {
+      "count42": 337,
+      "cut": 25.498026956100915,
+      "group": "sep",
+      "representatives": 308084,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 4.848148389164046,
+      "group": "sep",
+      "representatives": 308067,
+      "seed": 24
+    },
+    {
+      "count42": 371,
+      "cut": 30.696107870642372,
+      "group": "sep",
+      "representatives": 308092,
+      "seed": 25
+    },
+    {
+      "count42": 119,
+      "cut": 108.73886997553618,
+      "group": "sep",
+      "representatives": 308066,
+      "seed": 26
+    },
+    {
+      "count42": 249,
+      "cut": 30.34903774405028,
+      "group": "sep",
+      "representatives": 308081,
+      "seed": 27
+    },
+    {
+      "count42": 120,
+      "cut": 55.53136967093568,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 28
+    },
+    {
+      "count42": 404,
+      "cut": 26.130489960589898,
+      "group": "sep",
+      "representatives": 308073,
+      "seed": 29
+    },
+    {
+      "count42": 296,
+      "cut": 32.15072875258641,
+      "group": "sep",
+      "representatives": 308072,
+      "seed": 30
+    },
+    {
+      "count42": 385,
+      "cut": 30.723229588182456,
+      "group": "isotropic",
+      "representatives": 308065,
+      "seed": 1
+    },
+    {
+      "count42": 10000,
+      "cut": 1.0132474597594374,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 2
+    },
+    {
+      "count42": 10000,
+      "cut": 2.0193564316539456,
+      "group": "isotropic",
+      "representatives": 308069,
+      "seed": 3
+    },
+    {
+      "count42": 10000,
+      "cut": 1.1580726221046078,
+      "group": "isotropic",
+      "representatives": 308100,
+      "seed": 4
+    },
+    {
+      "count42": 187,
+      "cut": 35.76948840365014,
+      "group": "isotropic",
+      "representatives": 308069,
+      "seed": 5
+    },
+    {
+      "count42": 208,
+      "cut": 41.85955445742444,
+      "group": "isotropic",
+      "representatives": 308105,
+      "seed": 6
+    },
+    {
+      "count42": 10000,
+      "cut": 1.991999130860966,
+      "group": "isotropic",
+      "representatives": 308119,
+      "seed": 7
+    },
+    {
+      "count42": 327,
+      "cut": 34.52588307676584,
+      "group": "isotropic",
+      "representatives": 308065,
+      "seed": 8
+    },
+    {
+      "count42": 234,
+      "cut": 34.327410917578106,
+      "group": "isotropic",
+      "representatives": 308089,
+      "seed": 9
+    },
+    {
+      "count42": 10000,
+      "cut": 1.3521277100370996,
+      "group": "isotropic",
+      "representatives": 308101,
+      "seed": 10
+    },
+    {
+      "count42": 10000,
+      "cut": 7.366833272373047,
+      "group": "isotropic",
+      "representatives": 308065,
+      "seed": 11
+    },
+    {
+      "count42": 272,
+      "cut": 34.7862052122075,
+      "group": "isotropic",
+      "representatives": 308090,
+      "seed": 12
+    },
+    {
+      "count42": 318,
+      "cut": 34.72181044710116,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 13
+    },
+    {
+      "count42": 247,
+      "cut": 33.18372380000153,
+      "group": "isotropic",
+      "representatives": 308065,
+      "seed": 14
+    },
+    {
+      "count42": 275,
+      "cut": 25.560744529441312,
+      "group": "isotropic",
+      "representatives": 308077,
+      "seed": 15
+    },
+    {
+      "count42": 10000,
+      "cut": 1.7709702265845275,
+      "group": "isotropic",
+      "representatives": 308067,
+      "seed": 16
+    },
+    {
+      "count42": 10000,
+      "cut": 2.5533467365778906,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 17
+    },
+    {
+      "count42": 198,
+      "cut": 58.243379153982055,
+      "group": "isotropic",
+      "representatives": 308079,
+      "seed": 18
+    },
+    {
+      "count42": 9999,
+      "cut": 2.5802368235695963,
+      "group": "isotropic",
+      "representatives": 308099,
+      "seed": 19
+    },
+    {
+      "count42": 344,
+      "cut": 38.76699615991723,
+      "group": "isotropic",
+      "representatives": 308112,
+      "seed": 20
+    },
+    {
+      "count42": 605,
+      "cut": 38.98899418116633,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 21
+    },
+    {
+      "count42": 267,
+      "cut": 33.69072867239855,
+      "group": "isotropic",
+      "representatives": 308065,
+      "seed": 22
+    },
+    {
+      "count42": 10000,
+      "cut": 1.3402624937126857,
+      "group": "isotropic",
+      "representatives": 308074,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 1.6389757006892827,
+      "group": "isotropic",
+      "representatives": 308077,
+      "seed": 24
+    },
+    {
+      "count42": 318,
+      "cut": 42.78760850085293,
+      "group": "isotropic",
+      "representatives": 308069,
+      "seed": 25
+    },
+    {
+      "count42": 10000,
+      "cut": 1.5624656679239244,
+      "group": "isotropic",
+      "representatives": 308073,
+      "seed": 26
+    },
+    {
+      "count42": 242,
+      "cut": 31.035960545050052,
+      "group": "isotropic",
+      "representatives": 308068,
+      "seed": 27
+    },
+    {
+      "count42": 331,
+      "cut": 40.535316968145764,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 28
+    },
+    {
+      "count42": 10000,
+      "cut": 6.880667281542839,
+      "group": "isotropic",
+      "representatives": 308067,
+      "seed": 29
+    },
+    {
+      "count42": 302,
+      "cut": 32.17395319664101,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 30
+    }
+  ],
+  "frozen_sd": [
+    {
+      "changes": 1334,
+      "count42": 4875,
+      "countI": 16350,
+      "countJ": 15784,
+      "cut": 2.2613704797864562,
+      "group": "full",
+      "massJ": 0.4793945401906967,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 1
+    },
+    {
+      "changes": 6979,
+      "count42": 4075,
+      "countI": 13133,
+      "countJ": 16570,
+      "cut": 32.318361436672774,
+      "group": "full",
+      "massJ": 0.5022286623716354,
+      "near": 0,
+      "representatives": 308075,
+      "seed": 2
+    },
+    {
+      "changes": 1745,
+      "count42": 5237,
+      "countI": 17469,
+      "countJ": 15784,
+      "cut": 8.947452305824426,
+      "group": "full",
+      "massJ": 0.4796649068593979,
+      "near": 0,
+      "representatives": 308090,
+      "seed": 3
+    },
+    {
+      "changes": 1356,
+      "count42": 5099,
+      "countI": 17081,
+      "countJ": 15781,
+      "cut": 7.274565401675327,
+      "group": "full",
+      "massJ": 0.4796976149082184,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 4
+    },
+    {
+      "changes": 2086,
+      "count42": 5317,
+      "countI": 17591,
+      "countJ": 15809,
+      "cut": 1.5483724095727283,
+      "group": "full",
+      "massJ": 0.4805876612663269,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 5
+    },
+    {
+      "changes": 1703,
+      "count42": 5130,
+      "countI": 17110,
+      "countJ": 15771,
+      "cut": 2.0307689210828324,
+      "group": "full",
+      "massJ": 0.4810408502817154,
+      "near": 0,
+      "representatives": 308091,
+      "seed": 6
+    },
+    {
+      "changes": 790,
+      "count42": 4918,
+      "countI": 16448,
+      "countJ": 15758,
+      "cut": 2.6356162397542375,
+      "group": "full",
+      "massJ": 0.47904007136821747,
+      "near": 1,
+      "representatives": 308074,
+      "seed": 7
+    },
+    {
+      "changes": 1049,
+      "count42": 5038,
+      "countI": 16795,
+      "countJ": 15796,
+      "cut": 2.844202330324839,
+      "group": "full",
+      "massJ": 0.4801693260669708,
+      "near": 1,
+      "representatives": 308126,
+      "seed": 8
+    },
+    {
+      "changes": 1589,
+      "count42": 4794,
+      "countI": 15905,
+      "countJ": 15894,
+      "cut": 1.2025756789945645,
+      "group": "full",
+      "massJ": 0.484611913561821,
+      "near": 4,
+      "representatives": 308343,
+      "seed": 9
+    },
+    {
+      "changes": 12265,
+      "count42": 4587,
+      "countI": 15130,
+      "countJ": 16515,
+      "cut": 22.831557045875535,
+      "group": "full",
+      "massJ": 0.4989607706665993,
+      "near": 0,
+      "representatives": 308077,
+      "seed": 10
+    },
+    {
+      "changes": 1000,
+      "count42": 5004,
+      "countI": 16661,
+      "countJ": 15751,
+      "cut": 4.482456294697874,
+      "group": "full",
+      "massJ": 0.4815848022699356,
+      "near": 0,
+      "representatives": 308070,
+      "seed": 11
+    },
+    {
+      "changes": 994,
+      "count42": 5006,
+      "countI": 16612,
+      "countJ": 15738,
+      "cut": 2.436798318069445,
+      "group": "full",
+      "massJ": 0.4817481189966202,
+      "near": 1,
+      "representatives": 308117,
+      "seed": 12
+    },
+    {
+      "changes": 1789,
+      "count42": 5296,
+      "countI": 17460,
+      "countJ": 15995,
+      "cut": 14.689372568109036,
+      "group": "full",
+      "massJ": 0.4883474111557007,
+      "near": 1,
+      "representatives": 308065,
+      "seed": 13
+    },
+    {
+      "changes": 967,
+      "count42": 4559,
+      "countI": 15309,
+      "countJ": 15944,
+      "cut": 1.8657129884834491,
+      "group": "full",
+      "massJ": 0.48520298302173615,
+      "near": 3,
+      "representatives": 308392,
+      "seed": 14
+    },
+    {
+      "changes": 16116,
+      "count42": 5121,
+      "countI": 16805,
+      "countJ": 16197,
+      "cut": 11.710933886746446,
+      "group": "full",
+      "massJ": 0.48828310519456863,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 15
+    },
+    {
+      "changes": 13087,
+      "count42": 2356,
+      "countI": 7755,
+      "countJ": 16586,
+      "cut": 36.110438664656286,
+      "group": "full",
+      "massJ": 0.5000117532908916,
+      "near": 0,
+      "representatives": 308079,
+      "seed": 16
+    },
+    {
+      "changes": 2648,
+      "count42": 5986,
+      "countI": 19310,
+      "countJ": 16756,
+      "cut": 7.012265167102808,
+      "group": "full",
+      "massJ": 0.5071098729968071,
+      "near": 0,
+      "representatives": 308069,
+      "seed": 17
+    },
+    {
+      "changes": 959,
+      "count42": 5016,
+      "countI": 16611,
+      "countJ": 15880,
+      "cut": 8.152819353661437,
+      "group": "full",
+      "massJ": 0.48405222594738007,
+      "near": 1,
+      "representatives": 308065,
+      "seed": 18
+    },
+    {
+      "changes": 1405,
+      "count42": 5120,
+      "countI": 17136,
+      "countJ": 15811,
+      "cut": 3.3636885563401435,
+      "group": "full",
+      "massJ": 0.479801669716835,
+      "near": 0,
+      "representatives": 308094,
+      "seed": 19
+    },
+    {
+      "changes": 1871,
+      "count42": 5245,
+      "countI": 17380,
+      "countJ": 15805,
+      "cut": 3.6020065002990904,
+      "group": "full",
+      "massJ": 0.48121094703674316,
+      "near": 5,
+      "representatives": 308064,
+      "seed": 20
+    },
+    {
+      "changes": 1182,
+      "count42": 4439,
+      "countI": 14976,
+      "countJ": 15802,
+      "cut": 3.3079701566439237,
+      "group": "full",
+      "massJ": 0.47967757284641266,
+      "near": 1,
+      "representatives": 308089,
+      "seed": 21
+    },
+    {
+      "changes": 1072,
+      "count42": 5028,
+      "countI": 16815,
+      "countJ": 15815,
+      "cut": 9.57023207998011,
+      "group": "full",
+      "massJ": 0.4800718277692795,
+      "near": 3,
+      "representatives": 308086,
+      "seed": 22
+    },
+    {
+      "changes": 1369,
+      "count42": 5129,
+      "countI": 17088,
+      "countJ": 15801,
+      "cut": 2.8219596505173374,
+      "group": "full",
+      "massJ": 0.4798384755849838,
+      "near": 0,
+      "representatives": 308077,
+      "seed": 23
+    },
+    {
+      "changes": 874,
+      "count42": 5024,
+      "countI": 16607,
+      "countJ": 15877,
+      "cut": 10.156162998028062,
+      "group": "full",
+      "massJ": 0.4838225394487381,
+      "near": 0,
+      "representatives": 308088,
+      "seed": 24
+    },
+    {
+      "changes": 2357,
+      "count42": 5335,
+      "countI": 17690,
+      "countJ": 15807,
+      "cut": 2.623841521886357,
+      "group": "full",
+      "massJ": 0.48210033774375916,
+      "near": 0,
+      "representatives": 308112,
+      "seed": 25
+    },
+    {
+      "changes": 986,
+      "count42": 5037,
+      "countI": 16742,
+      "countJ": 15802,
+      "cut": 2.3163411705410946,
+      "group": "full",
+      "massJ": 0.48052816092967987,
+      "near": 0,
+      "representatives": 308072,
+      "seed": 26
+    },
+    {
+      "changes": 986,
+      "count42": 5064,
+      "countI": 16826,
+      "countJ": 15934,
+      "cut": 11.966036130882372,
+      "group": "full",
+      "massJ": 0.48409104347229004,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 27
+    },
+    {
+      "changes": 1163,
+      "count42": 5024,
+      "countI": 16880,
+      "countJ": 15867,
+      "cut": 0.8820958608765155,
+      "group": "full",
+      "massJ": 0.48129211366176605,
+      "near": 4,
+      "representatives": 308423,
+      "seed": 28
+    },
+    {
+      "changes": 1396,
+      "count42": 4458,
+      "countI": 15008,
+      "countJ": 15830,
+      "cut": 1.577266875250948,
+      "group": "full",
+      "massJ": 0.4798818975687027,
+      "near": 1,
+      "representatives": 308127,
+      "seed": 29
+    },
+    {
+      "changes": 11103,
+      "count42": 2967,
+      "countI": 9510,
+      "countJ": 16383,
+      "cut": 28.37251086988639,
+      "group": "full",
+      "massJ": 0.5000578537583351,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 30
+    },
+    {
+      "changes": 1864,
+      "count42": 5244,
+      "countI": 17442,
+      "countJ": 15866,
+      "cut": 62.55695336097802,
+      "group": "sep",
+      "massJ": 0.4822884202003479,
+      "near": 0,
+      "representatives": 308074,
+      "seed": 1
+    },
+    {
+      "changes": 1711,
+      "count42": 5149,
+      "countI": 17120,
+      "countJ": 15919,
+      "cut": 15.507796547306773,
+      "group": "sep",
+      "massJ": 0.48556530475616455,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 2
+    },
+    {
+      "changes": 1869,
+      "count42": 5166,
+      "countI": 17163,
+      "countJ": 15906,
+      "cut": 15.186930742722726,
+      "group": "sep",
+      "massJ": 0.48384442925453186,
+      "near": 0,
+      "representatives": 308087,
+      "seed": 3
+    },
+    {
+      "changes": 15023,
+      "count42": 2321,
+      "countI": 7604,
+      "countJ": 16317,
+      "cut": 23.99051195877265,
+      "group": "sep",
+      "massJ": 0.49869391322135925,
+      "near": 0,
+      "representatives": 308081,
+      "seed": 4
+    },
+    {
+      "changes": 1299,
+      "count42": 4960,
+      "countI": 16440,
+      "countJ": 15901,
+      "cut": 13.200428179042717,
+      "group": "sep",
+      "massJ": 0.48426443338394165,
+      "near": 2,
+      "representatives": 308150,
+      "seed": 5
+    },
+    {
+      "changes": 2556,
+      "count42": 5392,
+      "countI": 17905,
+      "countJ": 16013,
+      "cut": 51.44105045348074,
+      "group": "sep",
+      "massJ": 0.48783062398433685,
+      "near": 0,
+      "representatives": 308137,
+      "seed": 6
+    },
+    {
+      "changes": 681,
+      "count42": 5040,
+      "countI": 16764,
+      "countJ": 16261,
+      "cut": 14.576491917858753,
+      "group": "sep",
+      "massJ": 0.49467795714735985,
+      "near": 0,
+      "representatives": 308130,
+      "seed": 7
+    },
+    {
+      "changes": 2558,
+      "count42": 5353,
+      "countI": 17691,
+      "countJ": 16205,
+      "cut": 10.43122077034175,
+      "group": "sep",
+      "massJ": 0.4938555881381035,
+      "near": 3,
+      "representatives": 308101,
+      "seed": 8
+    },
+    {
+      "changes": 1738,
+      "count42": 5336,
+      "countI": 17537,
+      "countJ": 16059,
+      "cut": 48.36634114348868,
+      "group": "sep",
+      "massJ": 0.4897858798503876,
+      "near": 1,
+      "representatives": 308080,
+      "seed": 9
+    },
+    {
+      "changes": 949,
+      "count42": 4930,
+      "countI": 16370,
+      "countJ": 16415,
+      "cut": 13.493412825542787,
+      "group": "sep",
+      "massJ": 0.4971371181309223,
+      "near": 0,
+      "representatives": 308117,
+      "seed": 10
+    },
+    {
+      "changes": 920,
+      "count42": 5151,
+      "countI": 17160,
+      "countJ": 16324,
+      "cut": 17.362873200875732,
+      "group": "sep",
+      "massJ": 0.4955546520650387,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 11
+    },
+    {
+      "changes": 1451,
+      "count42": 5175,
+      "countI": 17187,
+      "countJ": 16160,
+      "cut": 15.585143935748158,
+      "group": "sep",
+      "massJ": 0.4922027289867401,
+      "near": 1,
+      "representatives": 308065,
+      "seed": 12
+    },
+    {
+      "changes": 2949,
+      "count42": 5495,
+      "countI": 18175,
+      "countJ": 15992,
+      "cut": 11.945340087135307,
+      "group": "sep",
+      "massJ": 0.4866899847984314,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 13
+    },
+    {
+      "changes": 2874,
+      "count42": 5492,
+      "countI": 18146,
+      "countJ": 15866,
+      "cut": 59.622413611246,
+      "group": "sep",
+      "massJ": 0.48256199061870575,
+      "near": 2,
+      "representatives": 308087,
+      "seed": 14
+    },
+    {
+      "changes": 777,
+      "count42": 4776,
+      "countI": 15986,
+      "countJ": 16317,
+      "cut": 13.69473707791581,
+      "group": "sep",
+      "massJ": 0.4957706108689308,
+      "near": 1,
+      "representatives": 308101,
+      "seed": 15
+    },
+    {
+      "changes": 2063,
+      "count42": 5340,
+      "countI": 17739,
+      "countJ": 15816,
+      "cut": 51.881955018478685,
+      "group": "sep",
+      "massJ": 0.48078636825084686,
+      "near": 1,
+      "representatives": 308069,
+      "seed": 16
+    },
+    {
+      "changes": 1926,
+      "count42": 5172,
+      "countI": 17140,
+      "countJ": 16144,
+      "cut": 14.399884108242558,
+      "group": "sep",
+      "massJ": 0.49168623983860016,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 17
+    },
+    {
+      "changes": 2689,
+      "count42": 5502,
+      "countI": 18370,
+      "countJ": 15789,
+      "cut": 53.12709197532226,
+      "group": "sep",
+      "massJ": 0.47965380549430847,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 18
+    },
+    {
+      "changes": 1028,
+      "count42": 4948,
+      "countI": 16496,
+      "countJ": 16180,
+      "cut": 12.701776898084976,
+      "group": "sep",
+      "massJ": 0.49280186742544174,
+      "near": 1,
+      "representatives": 308064,
+      "seed": 19
+    },
+    {
+      "changes": 2547,
+      "count42": 5500,
+      "countI": 18166,
+      "countJ": 15835,
+      "cut": 49.44465987422549,
+      "group": "sep",
+      "massJ": 0.4809803366661072,
+      "near": 0,
+      "representatives": 308106,
+      "seed": 20
+    },
+    {
+      "changes": 8558,
+      "count42": 5171,
+      "countI": 17087,
+      "countJ": 16239,
+      "cut": 13.659988108662041,
+      "group": "sep",
+      "massJ": 0.4903797619044781,
+      "near": 2,
+      "representatives": 308257,
+      "seed": 21
+    },
+    {
+      "changes": 12357,
+      "count42": 2616,
+      "countI": 8635,
+      "countJ": 16454,
+      "cut": 31.835539209763965,
+      "group": "sep",
+      "massJ": 0.5008028894662857,
+      "near": 0,
+      "representatives": 308125,
+      "seed": 22
+    },
+    {
+      "changes": 1535,
+      "count42": 5288,
+      "countI": 17394,
+      "countJ": 16319,
+      "cut": 11.185790931930288,
+      "group": "sep",
+      "massJ": 0.49664244055747986,
+      "near": 0,
+      "representatives": 308095,
+      "seed": 23
+    },
+    {
+      "changes": 1924,
+      "count42": 5315,
+      "countI": 17601,
+      "countJ": 15877,
+      "cut": 55.7795927792017,
+      "group": "sep",
+      "massJ": 0.4822746366262436,
+      "near": 0,
+      "representatives": 308105,
+      "seed": 24
+    },
+    {
+      "changes": 1808,
+      "count42": 4809,
+      "countI": 16000,
+      "countJ": 16104,
+      "cut": 15.350905702418078,
+      "group": "sep",
+      "massJ": 0.4908306896686554,
+      "near": 1,
+      "representatives": 308110,
+      "seed": 25
+    },
+    {
+      "changes": 11034,
+      "count42": 4560,
+      "countI": 14984,
+      "countJ": 16298,
+      "cut": 30.211620758062818,
+      "group": "sep",
+      "massJ": 0.49940478056669235,
+      "near": 0,
+      "representatives": 308082,
+      "seed": 26
+    },
+    {
+      "changes": 2316,
+      "count42": 5355,
+      "countI": 17752,
+      "countJ": 16098,
+      "cut": 14.95034958166946,
+      "group": "sep",
+      "massJ": 0.49009275436401367,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 27
+    },
+    {
+      "changes": 12930,
+      "count42": 4807,
+      "countI": 15534,
+      "countJ": 15988,
+      "cut": 11.316683104034311,
+      "group": "sep",
+      "massJ": 0.4880640059709549,
+      "near": 3,
+      "representatives": 308112,
+      "seed": 28
+    },
+    {
+      "changes": 3225,
+      "count42": 5617,
+      "countI": 18518,
+      "countJ": 16189,
+      "cut": 10.793152397776963,
+      "group": "sep",
+      "massJ": 0.49405473470687866,
+      "near": 0,
+      "representatives": 308077,
+      "seed": 29
+    },
+    {
+      "changes": 267,
+      "count42": 4954,
+      "countI": 16501,
+      "countJ": 16304,
+      "cut": 18.47820304563593,
+      "group": "sep",
+      "massJ": 0.49521317332983017,
+      "near": 1,
+      "representatives": 308108,
+      "seed": 30
+    },
+    {
+      "changes": 2212,
+      "count42": 5355,
+      "countI": 17554,
+      "countJ": 16370,
+      "cut": 13.093474328679056,
+      "group": "isotropic",
+      "massJ": 0.4973675161600113,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 1
+    },
+    {
+      "changes": 2518,
+      "count42": 5446,
+      "countI": 18085,
+      "countJ": 15995,
+      "cut": 71.14576149643185,
+      "group": "isotropic",
+      "massJ": 0.4879699945449829,
+      "near": 0,
+      "representatives": 308133,
+      "seed": 2
+    },
+    {
+      "changes": 979,
+      "count42": 5182,
+      "countI": 17197,
+      "countJ": 16274,
+      "cut": 54.2356714952151,
+      "group": "isotropic",
+      "massJ": 0.49414362013339996,
+      "near": 0,
+      "representatives": 308173,
+      "seed": 3
+    },
+    {
+      "changes": 2750,
+      "count42": 5427,
+      "countI": 18013,
+      "countJ": 15843,
+      "cut": 71.62933438116211,
+      "group": "isotropic",
+      "massJ": 0.48311862349510193,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 4
+    },
+    {
+      "changes": 5292,
+      "count42": 4849,
+      "countI": 16064,
+      "countJ": 16198,
+      "cut": 8.548632702450352,
+      "group": "isotropic",
+      "massJ": 0.49090225994586945,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 5
+    },
+    {
+      "changes": 14794,
+      "count42": 2155,
+      "countI": 6645,
+      "countJ": 16225,
+      "cut": 21.728943464622002,
+      "group": "isotropic",
+      "massJ": 0.4971017763018608,
+      "near": 2,
+      "representatives": 308079,
+      "seed": 6
+    },
+    {
+      "changes": 1137,
+      "count42": 5216,
+      "countI": 17275,
+      "countJ": 16258,
+      "cut": 58.96401221795773,
+      "group": "isotropic",
+      "massJ": 0.49402494728565216,
+      "near": 0,
+      "representatives": 308071,
+      "seed": 7
+    },
+    {
+      "changes": 1396,
+      "count42": 5330,
+      "countI": 17425,
+      "countJ": 16347,
+      "cut": 15.725029799748484,
+      "group": "isotropic",
+      "massJ": 0.4966796785593033,
+      "near": 0,
+      "representatives": 308071,
+      "seed": 8
+    },
+    {
+      "changes": 975,
+      "count42": 4961,
+      "countI": 16467,
+      "countJ": 16330,
+      "cut": 15.51221664152519,
+      "group": "isotropic",
+      "massJ": 0.49568116664886475,
+      "near": 0,
+      "representatives": 308069,
+      "seed": 9
+    },
+    {
+      "changes": 682,
+      "count42": 5167,
+      "countI": 17064,
+      "countJ": 16498,
+      "cut": 72.69443942296482,
+      "group": "isotropic",
+      "massJ": 0.49921271950006485,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 10
+    },
+    {
+      "changes": 774,
+      "count42": 5108,
+      "countI": 16965,
+      "countJ": 16273,
+      "cut": 62.26511707803463,
+      "group": "isotropic",
+      "massJ": 0.4946242570877075,
+      "near": 0,
+      "representatives": 308087,
+      "seed": 11
+    },
+    {
+      "changes": 2529,
+      "count42": 5373,
+      "countI": 17506,
+      "countJ": 16343,
+      "cut": 15.071875055865306,
+      "group": "isotropic",
+      "massJ": 0.4978281334042549,
+      "near": 5,
+      "representatives": 308192,
+      "seed": 12
+    },
+    {
+      "changes": 796,
+      "count42": 5064,
+      "countI": 16573,
+      "countJ": 16341,
+      "cut": 16.915445179872865,
+      "group": "isotropic",
+      "massJ": 0.49711234495043755,
+      "near": 0,
+      "representatives": 308073,
+      "seed": 13
+    },
+    {
+      "changes": 270,
+      "count42": 5046,
+      "countI": 16532,
+      "countJ": 16370,
+      "cut": 15.435726602092656,
+      "group": "isotropic",
+      "massJ": 0.4966772492043674,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 14
+    },
+    {
+      "changes": 4141,
+      "count42": 5436,
+      "countI": 17852,
+      "countJ": 16281,
+      "cut": 9.159152174913363,
+      "group": "isotropic",
+      "massJ": 0.49342968314886093,
+      "near": 1,
+      "representatives": 308104,
+      "seed": 15
+    },
+    {
+      "changes": 2576,
+      "count42": 5446,
+      "countI": 18067,
+      "countJ": 16005,
+      "cut": 78.86147020335036,
+      "group": "isotropic",
+      "massJ": 0.4887979030609131,
+      "near": 1,
+      "representatives": 308272,
+      "seed": 16
+    },
+    {
+      "changes": 901,
+      "count42": 5126,
+      "countI": 16986,
+      "countJ": 16197,
+      "cut": 75.49190677359607,
+      "group": "isotropic",
+      "massJ": 0.4930385798215866,
+      "near": 0,
+      "representatives": 308064,
+      "seed": 17
+    },
+    {
+      "changes": 12504,
+      "count42": 2764,
+      "countI": 9092,
+      "countJ": 16522,
+      "cut": 27.800445074545273,
+      "group": "isotropic",
+      "massJ": 0.5001862831413746,
+      "near": 0,
+      "representatives": 308064,
+      "seed": 18
+    },
+    {
+      "changes": 747,
+      "count42": 5241,
+      "countI": 17212,
+      "countJ": 16551,
+      "cut": 67.16788163689785,
+      "group": "isotropic",
+      "massJ": 0.5008810460567474,
+      "near": 0,
+      "representatives": 308082,
+      "seed": 19
+    },
+    {
+      "changes": 449,
+      "count42": 4951,
+      "countI": 16488,
+      "countJ": 16299,
+      "cut": 18.957848491764622,
+      "group": "isotropic",
+      "massJ": 0.4948144033551216,
+      "near": 0,
+      "representatives": 308083,
+      "seed": 20
+    },
+    {
+      "changes": 11817,
+      "count42": 4939,
+      "countI": 16124,
+      "countJ": 16125,
+      "cut": 13.728106395883298,
+      "group": "isotropic",
+      "massJ": 0.4924071133136749,
+      "near": 4,
+      "representatives": 308385,
+      "seed": 21
+    },
+    {
+      "changes": 2245,
+      "count42": 5081,
+      "countI": 16651,
+      "countJ": 16320,
+      "cut": 14.698057484421804,
+      "group": "isotropic",
+      "massJ": 0.49647822603583336,
+      "near": 0,
+      "representatives": 308075,
+      "seed": 22
+    },
+    {
+      "changes": 2262,
+      "count42": 5394,
+      "countI": 17910,
+      "countJ": 15884,
+      "cut": 82.07576297752082,
+      "group": "isotropic",
+      "massJ": 0.4843900054693222,
+      "near": 1,
+      "representatives": 308099,
+      "seed": 23
+    },
+    {
+      "changes": 2549,
+      "count42": 5429,
+      "countI": 18017,
+      "countJ": 16034,
+      "cut": 84.28746645280572,
+      "group": "isotropic",
+      "massJ": 0.4897901713848114,
+      "near": 0,
+      "representatives": 308071,
+      "seed": 24
+    },
+    {
+      "changes": 1473,
+      "count42": 5375,
+      "countI": 17531,
+      "countJ": 16440,
+      "cut": 19.90270664192149,
+      "group": "isotropic",
+      "massJ": 0.4983595684170723,
+      "near": 0,
+      "representatives": 308206,
+      "seed": 25
+    },
+    {
+      "changes": 2524,
+      "count42": 5456,
+      "countI": 18133,
+      "countJ": 15935,
+      "cut": 75.77099472663426,
+      "group": "isotropic",
+      "massJ": 0.4858723133802414,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 26
+    },
+    {
+      "changes": 1367,
+      "count42": 5042,
+      "countI": 16619,
+      "countJ": 16300,
+      "cut": 13.47561722558235,
+      "group": "isotropic",
+      "massJ": 0.4951811954379082,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 27
+    },
+    {
+      "changes": 574,
+      "count42": 4989,
+      "countI": 16608,
+      "countJ": 16290,
+      "cut": 19.179991647640108,
+      "group": "isotropic",
+      "massJ": 0.4949957951903343,
+      "near": 1,
+      "representatives": 308117,
+      "seed": 28
+    },
+    {
+      "changes": 708,
+      "count42": 5190,
+      "countI": 17110,
+      "countJ": 16526,
+      "cut": 79.18560581012137,
+      "group": "isotropic",
+      "massJ": 0.5008706152439117,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 29
+    },
+    {
+      "changes": 2262,
+      "count42": 5418,
+      "countI": 17674,
+      "countJ": 16374,
+      "cut": 14.668244111144471,
+      "group": "isotropic",
+      "massJ": 0.4989505410194397,
+      "near": 1,
+      "representatives": 308072,
+      "seed": 30
+    }
+  ],
+  "maximum": [
+    {
+      "changes": 5312,
+      "count42": 4096,
+      "countI": 12960,
+      "countJ": 17260,
+      "cut": 7.485891006208917,
+      "group": "full",
+      "massJ": 0.5240272507071495,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 1
+    },
+    {
+      "changes": 7761,
+      "count42": 3298,
+      "countI": 10439,
+      "countJ": 17120,
+      "cut": 75.82413895652735,
+      "group": "full",
+      "massJ": 0.517639584839344,
+      "near": 1,
+      "representatives": 308081,
+      "seed": 2
+    },
+    {
+      "changes": 5095,
+      "count42": 5842,
+      "countI": 19568,
+      "countJ": 15495,
+      "cut": 0.49949146397020827,
+      "group": "full",
+      "massJ": 0.47514617443084717,
+      "near": 0,
+      "representatives": 308070,
+      "seed": 3
+    },
+    {
+      "changes": 5315,
+      "count42": 4024,
+      "countI": 12676,
+      "countJ": 16957,
+      "cut": 0.5964710765395616,
+      "group": "full",
+      "massJ": 0.5149753466248512,
+      "near": 0,
+      "representatives": 308086,
+      "seed": 4
+    },
+    {
+      "changes": 3950,
+      "count42": 4551,
+      "countI": 14467,
+      "countJ": 17237,
+      "cut": 3.6808007250458505,
+      "group": "full",
+      "massJ": 0.5230114310979843,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 5
+    },
+    {
+      "changes": 4625,
+      "count42": 4289,
+      "countI": 13568,
+      "countJ": 17267,
+      "cut": 4.483961290198156,
+      "group": "full",
+      "massJ": 0.5239160992205143,
+      "near": 6,
+      "representatives": 308214,
+      "seed": 6
+    },
+    {
+      "changes": 4500,
+      "count42": 4329,
+      "countI": 13762,
+      "countJ": 17286,
+      "cut": 8.053968543788379,
+      "group": "full",
+      "massJ": 0.5243694484233856,
+      "near": 2,
+      "representatives": 308067,
+      "seed": 7
+    },
+    {
+      "changes": 4263,
+      "count42": 4423,
+      "countI": 14073,
+      "countJ": 17248,
+      "cut": 6.141543585890689,
+      "group": "full",
+      "massJ": 0.5233897715806961,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 8
+    },
+    {
+      "changes": 4885,
+      "count42": 4220,
+      "countI": 13437,
+      "countJ": 17316,
+      "cut": 6.157073355360538,
+      "group": "full",
+      "massJ": 0.524707704782486,
+      "near": 7,
+      "representatives": 308292,
+      "seed": 9
+    },
+    {
+      "changes": 5688,
+      "count42": 4241,
+      "countI": 13479,
+      "countJ": 16911,
+      "cut": 64.15877239068824,
+      "group": "full",
+      "massJ": 0.5121477395296097,
+      "near": 0,
+      "representatives": 308109,
+      "seed": 10
+    },
+    {
+      "changes": 7190,
+      "count42": 4988,
+      "countI": 16434,
+      "countJ": 15818,
+      "cut": 0.039761295027609944,
+      "group": "full",
+      "massJ": 0.48393113911151886,
+      "near": 0,
+      "representatives": 308074,
+      "seed": 11
+    },
+    {
+      "changes": 5053,
+      "count42": 4089,
+      "countI": 12874,
+      "countJ": 16971,
+      "cut": 0.23336597574801454,
+      "group": "full",
+      "massJ": 0.5160528644919395,
+      "near": 0,
+      "representatives": 308080,
+      "seed": 12
+    },
+    {
+      "changes": 5392,
+      "count42": 5976,
+      "countI": 19942,
+      "countJ": 15458,
+      "cut": 2.0830709018960847,
+      "group": "full",
+      "massJ": 0.475180521607399,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 13
+    },
+    {
+      "changes": 5210,
+      "count42": 4076,
+      "countI": 12936,
+      "countJ": 17262,
+      "cut": 3.39742420486267,
+      "group": "full",
+      "massJ": 0.52363620698452,
+      "near": 2,
+      "representatives": 308104,
+      "seed": 14
+    },
+    {
+      "changes": 8788,
+      "count42": 3297,
+      "countI": 10481,
+      "countJ": 16727,
+      "cut": 37.66573702967753,
+      "group": "full",
+      "massJ": 0.509926401078701,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 15
+    },
+    {
+      "changes": 6472,
+      "count42": 3957,
+      "countI": 12531,
+      "countJ": 17063,
+      "cut": 58.579327022080825,
+      "group": "full",
+      "massJ": 0.5157338976860046,
+      "near": 2,
+      "representatives": 308148,
+      "seed": 16
+    },
+    {
+      "changes": 5220,
+      "count42": 5900,
+      "countI": 19724,
+      "countJ": 15498,
+      "cut": 0.7030177923766836,
+      "group": "full",
+      "massJ": 0.4756777733564377,
+      "near": 0,
+      "representatives": 308089,
+      "seed": 17
+    },
+    {
+      "changes": 4967,
+      "count42": 5838,
+      "countI": 19517,
+      "countJ": 15518,
+      "cut": 0.3969843503646356,
+      "group": "full",
+      "massJ": 0.47539450228214264,
+      "near": 1,
+      "representatives": 308147,
+      "seed": 18
+    },
+    {
+      "changes": 5298,
+      "count42": 4072,
+      "countI": 12781,
+      "countJ": 17119,
+      "cut": 1.1003491271801424,
+      "group": "full",
+      "massJ": 0.5206092298030853,
+      "near": 0,
+      "representatives": 308082,
+      "seed": 19
+    },
+    {
+      "changes": 4283,
+      "count42": 4449,
+      "countI": 14118,
+      "countJ": 17253,
+      "cut": 8.095763490619987,
+      "group": "full",
+      "massJ": 0.5238054394721985,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 20
+    },
+    {
+      "changes": 5105,
+      "count42": 4140,
+      "countI": 13101,
+      "countJ": 17306,
+      "cut": 7.805887301920218,
+      "group": "full",
+      "massJ": 0.5245182737708092,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 21
+    },
+    {
+      "changes": 7106,
+      "count42": 4558,
+      "countI": 14947,
+      "countJ": 15975,
+      "cut": 0.10186512325683919,
+      "group": "full",
+      "massJ": 0.48758453130722046,
+      "near": 2,
+      "representatives": 308078,
+      "seed": 22
+    },
+    {
+      "changes": 4369,
+      "count42": 5621,
+      "countI": 18833,
+      "countJ": 15496,
+      "cut": 0.8799827975942645,
+      "group": "full",
+      "massJ": 0.47547273337841034,
+      "near": 7,
+      "representatives": 308157,
+      "seed": 23
+    },
+    {
+      "changes": 4824,
+      "count42": 5788,
+      "countI": 19372,
+      "countJ": 15508,
+      "cut": 0.40404399757712905,
+      "group": "full",
+      "massJ": 0.47494007647037506,
+      "near": 0,
+      "representatives": 308086,
+      "seed": 24
+    },
+    {
+      "changes": 4868,
+      "count42": 4209,
+      "countI": 13284,
+      "countJ": 17218,
+      "cut": 5.387465823360593,
+      "group": "full",
+      "massJ": 0.5233295876532793,
+      "near": 2,
+      "representatives": 308064,
+      "seed": 25
+    },
+    {
+      "changes": 4174,
+      "count42": 4433,
+      "countI": 14123,
+      "countJ": 17253,
+      "cut": 4.748166941538438,
+      "group": "full",
+      "massJ": 0.5234185308218002,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 26
+    },
+    {
+      "changes": 5256,
+      "count42": 5917,
+      "countI": 19799,
+      "countJ": 15535,
+      "cut": 0.657980567039416,
+      "group": "full",
+      "massJ": 0.4754621088504791,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 27
+    },
+    {
+      "changes": 4306,
+      "count42": 4446,
+      "countI": 14115,
+      "countJ": 17237,
+      "cut": 3.5495283894237204,
+      "group": "full",
+      "massJ": 0.5230415314435959,
+      "near": 3,
+      "representatives": 308073,
+      "seed": 28
+    },
+    {
+      "changes": 5116,
+      "count42": 4136,
+      "countI": 13082,
+      "countJ": 17256,
+      "cut": 4.113742795850323,
+      "group": "full",
+      "massJ": 0.5238679498434067,
+      "near": 3,
+      "representatives": 308279,
+      "seed": 29
+    },
+    {
+      "changes": 6162,
+      "count42": 4182,
+      "countI": 13295,
+      "countJ": 16991,
+      "cut": 62.80252787083417,
+      "group": "full",
+      "massJ": 0.5139667615294456,
+      "near": 0,
+      "representatives": 308070,
+      "seed": 30
+    },
+    {
+      "changes": 5259,
+      "count42": 4004,
+      "countI": 12615,
+      "countJ": 16934,
+      "cut": 4.8521162323680675,
+      "group": "sep",
+      "massJ": 0.5134543776512146,
+      "near": 0,
+      "representatives": 308157,
+      "seed": 1
+    },
+    {
+      "changes": 4726,
+      "count42": 4280,
+      "countI": 13575,
+      "countJ": 17211,
+      "cut": 29.11872845645265,
+      "group": "sep",
+      "massJ": 0.5230557024478912,
+      "near": 1,
+      "representatives": 308089,
+      "seed": 2
+    },
+    {
+      "changes": 4875,
+      "count42": 4204,
+      "countI": 13375,
+      "countJ": 17230,
+      "cut": 28.579164733251808,
+      "group": "sep",
+      "massJ": 0.5228100270032883,
+      "near": 0,
+      "representatives": 308077,
+      "seed": 3
+    },
+    {
+      "changes": 7003,
+      "count42": 4010,
+      "countI": 12850,
+      "countJ": 16873,
+      "cut": 47.92288673170499,
+      "group": "sep",
+      "massJ": 0.510933168232441,
+      "near": 0,
+      "representatives": 308069,
+      "seed": 4
+    },
+    {
+      "changes": 4929,
+      "count42": 4181,
+      "countI": 13258,
+      "countJ": 17221,
+      "cut": 25.557969842096988,
+      "group": "sep",
+      "massJ": 0.5227968394756317,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 5
+    },
+    {
+      "changes": 5179,
+      "count42": 4064,
+      "countI": 12762,
+      "countJ": 16945,
+      "cut": 6.290418008777715,
+      "group": "sep",
+      "massJ": 0.5149311572313309,
+      "near": 1,
+      "representatives": 308096,
+      "seed": 6
+    },
+    {
+      "changes": 5153,
+      "count42": 4111,
+      "countI": 13064,
+      "countJ": 17245,
+      "cut": 28.695539199734718,
+      "group": "sep",
+      "massJ": 0.5234983116388321,
+      "near": 7,
+      "representatives": 308206,
+      "seed": 7
+    },
+    {
+      "changes": 4972,
+      "count42": 4214,
+      "countI": 13347,
+      "countJ": 17217,
+      "cut": 24.515554415424624,
+      "group": "sep",
+      "massJ": 0.523052915930748,
+      "near": 2,
+      "representatives": 308203,
+      "seed": 8
+    },
+    {
+      "changes": 6269,
+      "count42": 3937,
+      "countI": 12485,
+      "countJ": 16508,
+      "cut": 1.1566621594504196,
+      "group": "sep",
+      "massJ": 0.5036585330963135,
+      "near": 0,
+      "representatives": 308094,
+      "seed": 9
+    },
+    {
+      "changes": 5174,
+      "count42": 4121,
+      "countI": 13106,
+      "countJ": 17220,
+      "cut": 26.080923952201537,
+      "group": "sep",
+      "massJ": 0.5230352878570557,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 10
+    },
+    {
+      "changes": 5374,
+      "count42": 4040,
+      "countI": 12780,
+      "countJ": 17228,
+      "cut": 33.528580885632174,
+      "group": "sep",
+      "massJ": 0.5231588184833527,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 11
+    },
+    {
+      "changes": 4845,
+      "count42": 4224,
+      "countI": 13391,
+      "countJ": 17226,
+      "cut": 31.70314378709949,
+      "group": "sep",
+      "massJ": 0.5233491510152817,
+      "near": 1,
+      "representatives": 308337,
+      "seed": 12
+    },
+    {
+      "changes": 4939,
+      "count42": 4235,
+      "countI": 13406,
+      "countJ": 17227,
+      "cut": 25.892048693537205,
+      "group": "sep",
+      "massJ": 0.5228268653154373,
+      "near": 0,
+      "representatives": 308095,
+      "seed": 13
+    },
+    {
+      "changes": 5599,
+      "count42": 6008,
+      "countI": 20109,
+      "countJ": 15458,
+      "cut": 2.2743299746969856,
+      "group": "sep",
+      "massJ": 0.47582678496837616,
+      "near": 4,
+      "representatives": 308272,
+      "seed": 14
+    },
+    {
+      "changes": 4942,
+      "count42": 4178,
+      "countI": 13216,
+      "countJ": 17220,
+      "cut": 25.751207160465263,
+      "group": "sep",
+      "massJ": 0.5229398012161255,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 15
+    },
+    {
+      "changes": 5457,
+      "count42": 4018,
+      "countI": 12659,
+      "countJ": 16758,
+      "cut": 2.0506397584268363,
+      "group": "sep",
+      "massJ": 0.509555771946907,
+      "near": 0,
+      "representatives": 308069,
+      "seed": 16
+    },
+    {
+      "changes": 5220,
+      "count42": 4105,
+      "countI": 13025,
+      "countJ": 17227,
+      "cut": 30.22559065203177,
+      "group": "sep",
+      "massJ": 0.522910937666893,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 17
+    },
+    {
+      "changes": 5268,
+      "count42": 4068,
+      "countI": 12804,
+      "countJ": 16836,
+      "cut": 3.3784953094084256,
+      "group": "sep",
+      "massJ": 0.5122214555740356,
+      "near": 1,
+      "representatives": 308076,
+      "seed": 18
+    },
+    {
+      "changes": 5084,
+      "count42": 4158,
+      "countI": 13212,
+      "countJ": 17246,
+      "cut": 26.975646856375462,
+      "group": "sep",
+      "massJ": 0.5232539623975754,
+      "near": 0,
+      "representatives": 308081,
+      "seed": 19
+    },
+    {
+      "changes": 7894,
+      "count42": 4619,
+      "countI": 14787,
+      "countJ": 16123,
+      "cut": 0.6774283529811724,
+      "group": "sep",
+      "massJ": 0.4905083030462265,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 20
+    },
+    {
+      "changes": 5701,
+      "count42": 4738,
+      "countI": 15102,
+      "countJ": 16751,
+      "cut": 48.66457767851677,
+      "group": "sep",
+      "massJ": 0.5092020444571972,
+      "near": 0,
+      "representatives": 308064,
+      "seed": 21
+    },
+    {
+      "changes": 6423,
+      "count42": 4819,
+      "countI": 15257,
+      "countJ": 16866,
+      "cut": 63.48111089505555,
+      "group": "sep",
+      "massJ": 0.5116311609745026,
+      "near": 1,
+      "representatives": 308105,
+      "seed": 22
+    },
+    {
+      "changes": 4551,
+      "count42": 4348,
+      "countI": 13802,
+      "countJ": 17211,
+      "cut": 25.239184778180046,
+      "group": "sep",
+      "massJ": 0.5223942250013351,
+      "near": 0,
+      "representatives": 308072,
+      "seed": 23
+    },
+    {
+      "changes": 5352,
+      "count42": 4008,
+      "countI": 12595,
+      "countJ": 16953,
+      "cut": 5.391817074881767,
+      "group": "sep",
+      "massJ": 0.514356717467308,
+      "near": 1,
+      "representatives": 308223,
+      "seed": 24
+    },
+    {
+      "changes": 5045,
+      "count42": 4132,
+      "countI": 13080,
+      "countJ": 17213,
+      "cut": 30.43458420711434,
+      "group": "sep",
+      "massJ": 0.5228806138038635,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 25
+    },
+    {
+      "changes": 5424,
+      "count42": 4991,
+      "countI": 15982,
+      "countJ": 17056,
+      "cut": 98.61514187960914,
+      "group": "sep",
+      "massJ": 0.5180771048180759,
+      "near": 2,
+      "representatives": 308064,
+      "seed": 26
+    },
+    {
+      "changes": 5061,
+      "count42": 4166,
+      "countI": 13236,
+      "countJ": 17283,
+      "cut": 29.985123934415213,
+      "group": "sep",
+      "massJ": 0.5236540883779526,
+      "near": 0,
+      "representatives": 308086,
+      "seed": 27
+    },
+    {
+      "changes": 8271,
+      "count42": 4100,
+      "countI": 13098,
+      "countJ": 16521,
+      "cut": 31.148779721172943,
+      "group": "sep",
+      "massJ": 0.5029949471354485,
+      "near": 4,
+      "representatives": 308084,
+      "seed": 28
+    },
+    {
+      "changes": 5525,
+      "count42": 4015,
+      "countI": 12764,
+      "countJ": 17227,
+      "cut": 26.075342353285343,
+      "group": "sep",
+      "massJ": 0.523023933172226,
+      "near": 0,
+      "representatives": 308106,
+      "seed": 29
+    },
+    {
+      "changes": 4654,
+      "count42": 4285,
+      "countI": 13580,
+      "countJ": 17254,
+      "cut": 31.475992505644623,
+      "group": "sep",
+      "massJ": 0.5232745260000229,
+      "near": 3,
+      "representatives": 308165,
+      "seed": 30
+    },
+    {
+      "changes": 5190,
+      "count42": 4122,
+      "countI": 13090,
+      "countJ": 17262,
+      "cut": 30.5125628632046,
+      "group": "isotropic",
+      "massJ": 0.5230055749416351,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 1
+    },
+    {
+      "changes": 5405,
+      "count42": 5828,
+      "countI": 19556,
+      "countJ": 15449,
+      "cut": 1.234126720480023,
+      "group": "isotropic",
+      "massJ": 0.475460946559906,
+      "near": 1,
+      "representatives": 308080,
+      "seed": 2
+    },
+    {
+      "changes": 5048,
+      "count42": 5816,
+      "countI": 19439,
+      "countJ": 15471,
+      "cut": 2.97888507136184,
+      "group": "isotropic",
+      "massJ": 0.4752708971500397,
+      "near": 0,
+      "representatives": 308078,
+      "seed": 3
+    },
+    {
+      "changes": 5267,
+      "count42": 5145,
+      "countI": 16995,
+      "countJ": 15654,
+      "cut": 0.7716268135056736,
+      "group": "isotropic",
+      "massJ": 0.4804466962814331,
+      "near": 0,
+      "representatives": 308082,
+      "seed": 4
+    },
+    {
+      "changes": 7534,
+      "count42": 3550,
+      "countI": 11337,
+      "countJ": 16927,
+      "cut": 27.67428614597658,
+      "group": "isotropic",
+      "massJ": 0.5113338083028793,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 5
+    },
+    {
+      "changes": 5689,
+      "count42": 4084,
+      "countI": 12861,
+      "countJ": 17052,
+      "cut": 38.46373960788837,
+      "group": "isotropic",
+      "massJ": 0.5138264000415802,
+      "near": 0,
+      "representatives": 308097,
+      "seed": 6
+    },
+    {
+      "changes": 5966,
+      "count42": 4141,
+      "countI": 13173,
+      "countJ": 16447,
+      "cut": 1.5275704666103926,
+      "group": "isotropic",
+      "massJ": 0.5000006705522537,
+      "near": 5,
+      "representatives": 308080,
+      "seed": 7
+    },
+    {
+      "changes": 4757,
+      "count42": 4264,
+      "countI": 13524,
+      "countJ": 17243,
+      "cut": 34.04483122253819,
+      "group": "isotropic",
+      "massJ": 0.5231549888849258,
+      "near": 2,
+      "representatives": 308078,
+      "seed": 8
+    },
+    {
+      "changes": 4634,
+      "count42": 4318,
+      "countI": 13744,
+      "countJ": 17270,
+      "cut": 33.19719526815622,
+      "group": "isotropic",
+      "massJ": 0.523109570145607,
+      "near": 0,
+      "representatives": 308072,
+      "seed": 9
+    },
+    {
+      "changes": 7715,
+      "count42": 4978,
+      "countI": 16483,
+      "countJ": 15884,
+      "cut": 0.9408134813518412,
+      "group": "isotropic",
+      "massJ": 0.4847872108221054,
+      "near": 1,
+      "representatives": 308106,
+      "seed": 10
+    },
+    {
+      "changes": 5314,
+      "count42": 3998,
+      "countI": 12567,
+      "countJ": 16935,
+      "cut": 7.215345545514642,
+      "group": "isotropic",
+      "massJ": 0.5134488642215729,
+      "near": 1,
+      "representatives": 308072,
+      "seed": 11
+    },
+    {
+      "changes": 4504,
+      "count42": 4387,
+      "countI": 13967,
+      "countJ": 17251,
+      "cut": 33.58146983551624,
+      "group": "isotropic",
+      "massJ": 0.522769421339035,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 12
+    },
+    {
+      "changes": 5207,
+      "count42": 4093,
+      "countI": 12996,
+      "countJ": 17231,
+      "cut": 34.14780498715467,
+      "group": "isotropic",
+      "massJ": 0.523094654083252,
+      "near": 0,
+      "representatives": 308070,
+      "seed": 13
+    },
+    {
+      "changes": 3965,
+      "count42": 4653,
+      "countI": 14715,
+      "countJ": 17212,
+      "cut": 32.37397034877519,
+      "group": "isotropic",
+      "massJ": 0.5224024653434753,
+      "near": 0,
+      "representatives": 308070,
+      "seed": 14
+    },
+    {
+      "changes": 5374,
+      "count42": 4122,
+      "countI": 13069,
+      "countJ": 17275,
+      "cut": 24.559392492853362,
+      "group": "isotropic",
+      "massJ": 0.5231864005327225,
+      "near": 2,
+      "representatives": 308365,
+      "seed": 15
+    },
+    {
+      "changes": 5542,
+      "count42": 5967,
+      "countI": 19966,
+      "countJ": 15462,
+      "cut": 2.049257886118376,
+      "group": "isotropic",
+      "massJ": 0.4758252203464508,
+      "near": 6,
+      "representatives": 308255,
+      "seed": 16
+    },
+    {
+      "changes": 5750,
+      "count42": 4125,
+      "countI": 13030,
+      "countJ": 16424,
+      "cut": 1.6354426338308374,
+      "group": "isotropic",
+      "massJ": 0.5019723922014236,
+      "near": 2,
+      "representatives": 308148,
+      "seed": 17
+    },
+    {
+      "changes": 9337,
+      "count42": 2789,
+      "countI": 8785,
+      "countJ": 17094,
+      "cut": 51.388306709358375,
+      "group": "isotropic",
+      "massJ": 0.5151735544204712,
+      "near": 0,
+      "representatives": 308064,
+      "seed": 18
+    },
+    {
+      "changes": 5297,
+      "count42": 5889,
+      "countI": 19748,
+      "countJ": 15495,
+      "cut": 1.9315978743300866,
+      "group": "isotropic",
+      "massJ": 0.4761912673711777,
+      "near": 1,
+      "representatives": 308251,
+      "seed": 19
+    },
+    {
+      "changes": 4017,
+      "count42": 4604,
+      "countI": 14675,
+      "countJ": 17270,
+      "cut": 38.241697025981026,
+      "group": "isotropic",
+      "massJ": 0.5230909883975983,
+      "near": 1,
+      "representatives": 308084,
+      "seed": 20
+    },
+    {
+      "changes": 7137,
+      "count42": 3717,
+      "countI": 11751,
+      "countJ": 16944,
+      "cut": 45.722363082016585,
+      "group": "isotropic",
+      "massJ": 0.5123473256826401,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 21
+    },
+    {
+      "changes": 5057,
+      "count42": 4191,
+      "countI": 13280,
+      "countJ": 17239,
+      "cut": 32.34682727264054,
+      "group": "isotropic",
+      "massJ": 0.5226885974407196,
+      "near": 1,
+      "representatives": 308116,
+      "seed": 22
+    },
+    {
+      "changes": 7419,
+      "count42": 4850,
+      "countI": 15984,
+      "countJ": 15831,
+      "cut": 0.9249856706232404,
+      "group": "isotropic",
+      "massJ": 0.485705241560936,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 23
+    },
+    {
+      "changes": 7420,
+      "count42": 4605,
+      "countI": 14833,
+      "countJ": 16067,
+      "cut": 1.168048004203018,
+      "group": "isotropic",
+      "massJ": 0.4899190664291382,
+      "near": 1,
+      "representatives": 308259,
+      "seed": 24
+    },
+    {
+      "changes": 5084,
+      "count42": 4156,
+      "countI": 13152,
+      "countJ": 17252,
+      "cut": 42.08122269710647,
+      "group": "isotropic",
+      "massJ": 0.5232046097517014,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 25
+    },
+    {
+      "changes": 7080,
+      "count42": 4359,
+      "countI": 13850,
+      "countJ": 16092,
+      "cut": 1.0867144313247872,
+      "group": "isotropic",
+      "massJ": 0.4925771653652191,
+      "near": 0,
+      "representatives": 308151,
+      "seed": 26
+    },
+    {
+      "changes": 4182,
+      "count42": 4540,
+      "countI": 14381,
+      "countJ": 17193,
+      "cut": 29.64231137632042,
+      "group": "isotropic",
+      "massJ": 0.5220445841550827,
+      "near": 1,
+      "representatives": 308128,
+      "seed": 27
+    },
+    {
+      "changes": 5056,
+      "count42": 4165,
+      "countI": 13242,
+      "countJ": 17276,
+      "cut": 39.92612601709591,
+      "group": "isotropic",
+      "massJ": 0.5233501195907593,
+      "near": 4,
+      "representatives": 308172,
+      "seed": 28
+    },
+    {
+      "changes": 5660,
+      "count42": 5978,
+      "countI": 20072,
+      "countJ": 15448,
+      "cut": 7.220784415152349,
+      "group": "isotropic",
+      "massJ": 0.47595635056495667,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 29
+    },
+    {
+      "changes": 4559,
+      "count42": 4351,
+      "countI": 13759,
+      "countJ": 17228,
+      "cut": 31.332246274474485,
+      "group": "isotropic",
+      "massJ": 0.5228029191493988,
+      "near": 2,
+      "representatives": 308086,
+      "seed": 30
+    }
+  ],
+  "mismatch": [
+    [
+      0,
+      0,
+      616126,
+      595564,
+      55303,
+      0,
+      0,
+      616126,
+      616118,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1662,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "orbit_agreement_by_feature": [
+    1.0,
+    1.0,
+    0.338287353515625,
+    0.09381103515625,
+    0.172576904296875,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "orientation_controls": [
+    [
+      "prefix",
+      0,
+      5,
+      0.021625446743036326,
+      0.03033447265625
+    ],
+    [
+      "prefix",
+      0,
+      6,
+      0.008809886289492733,
+      0.014862060546875
+    ],
+    [
+      "prefix",
+      0,
+      7,
+      0.003004255623038145,
+      0.007659912109375
+    ],
+    [
+      "prefix",
+      0,
+      8,
+      0.0008212605863086446,
+      0.003509521484375
+    ],
+    [
+      "prefix",
+      0,
+      9,
+      0.0003051323917510379,
+      0.00146484375
+    ],
+    [
+      "prefix",
+      0,
+      10,
+      9.251354430749555e-05,
+      0.00054931640625
+    ],
+    [
+      "prefix",
+      1,
+      5,
+      0.017087413938058123,
+      0.031982421875
+    ],
+    [
+      "prefix",
+      1,
+      6,
+      0.0072501403933610984,
+      0.015838623046875
+    ],
+    [
+      "prefix",
+      1,
+      7,
+      0.002929595569737359,
+      0.00830078125
+    ],
+    [
+      "prefix",
+      1,
+      8,
+      0.0009348737108967971,
+      0.00421142578125
+    ],
+    [
+      "prefix",
+      1,
+      9,
+      0.00047068294472234575,
+      0.00213623046875
+    ],
+    [
+      "prefix",
+      1,
+      10,
+      0.0002434566955460409,
+      0.00115966796875
+    ],
+    [
+      "suffix",
+      0,
+      5,
+      0.9966516589139235,
+      0.0308837890625
+    ],
+    [
+      "suffix",
+      0,
+      6,
+      0.9498203289586871,
+      0.0155029296875
+    ],
+    [
+      "suffix",
+      0,
+      7,
+      0.8010471883997754,
+      0.007537841796875
+    ],
+    [
+      "suffix",
+      0,
+      8,
+      0.22230030870308995,
+      0.0035400390625
+    ],
+    [
+      "suffix",
+      0,
+      9,
+      0.22229868565845298,
+      0.001953125
+    ],
+    [
+      "suffix",
+      0,
+      10,
+      0.21563933351295028,
+      0.000946044921875
+    ],
+    [
+      "suffix",
+      1,
+      5,
+      0.0,
+      0.033660888671875
+    ],
+    [
+      "suffix",
+      1,
+      6,
+      0.0,
+      0.016998291015625
+    ],
+    [
+      "suffix",
+      1,
+      7,
+      0.0,
+      0.00823974609375
+    ],
+    [
+      "suffix",
+      1,
+      8,
+      0.0,
+      0.00372314453125
+    ],
+    [
+      "suffix",
+      1,
+      9,
+      0.0,
+      0.00189208984375
+    ],
+    [
+      "suffix",
+      1,
+      10,
+      0.0,
+      0.00079345703125
+    ]
+  ],
+  "paired_size": 32768,
+  "r42_only": [
+    {
+      "count42": 303,
+      "cut": 7.497991263474535,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 1
+    },
+    {
+      "count42": 344,
+      "cut": 76.76152030130552,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 2
+    },
+    {
+      "count42": 10000,
+      "cut": 0.48877665196068354,
+      "group": "full",
+      "representatives": 308067,
+      "seed": 3
+    },
+    {
+      "count42": 10000,
+      "cut": 0.6066746513694561,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 4
+    },
+    {
+      "count42": 337,
+      "cut": 3.689067300968284,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 5
+    },
+    {
+      "count42": 398,
+      "cut": 4.494482724829137,
+      "group": "full",
+      "representatives": 308073,
+      "seed": 6
+    },
+    {
+      "count42": 240,
+      "cut": 8.068606209363697,
+      "group": "full",
+      "representatives": 308071,
+      "seed": 7
+    },
+    {
+      "count42": 412,
+      "cut": 6.154387454375923,
+      "group": "full",
+      "representatives": 308089,
+      "seed": 8
+    },
+    {
+      "count42": 24,
+      "cut": 6.165823578284325,
+      "group": "full",
+      "representatives": 308074,
+      "seed": 9
+    },
+    {
+      "count42": 360,
+      "cut": 65.9259751141218,
+      "group": "full",
+      "representatives": 308075,
+      "seed": 10
+    },
+    {
+      "count42": 10000,
+      "cut": 0.047688911009909685,
+      "group": "full",
+      "representatives": 308083,
+      "seed": 11
+    },
+    {
+      "count42": 10000,
+      "cut": 0.23600777449480012,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 12
+    },
+    {
+      "count42": 10000,
+      "cut": 2.0808388592346,
+      "group": "full",
+      "representatives": 308069,
+      "seed": 13
+    },
+    {
+      "count42": 392,
+      "cut": 3.4041017613314803,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 14
+    },
+    {
+      "count42": 352,
+      "cut": 38.86249283764113,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 15
+    },
+    {
+      "count42": 358,
+      "cut": 59.8341117888291,
+      "group": "full",
+      "representatives": 308080,
+      "seed": 16
+    },
+    {
+      "count42": 9999,
+      "cut": 0.69248444467831,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 17
+    },
+    {
+      "count42": 10000,
+      "cut": 0.39263874146203404,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 18
+    },
+    {
+      "count42": 9904,
+      "cut": 1.1058633656994057,
+      "group": "full",
+      "representatives": 308075,
+      "seed": 19
+    },
+    {
+      "count42": 400,
+      "cut": 8.11274078329054,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 20
+    },
+    {
+      "count42": 384,
+      "cut": 7.8209401600885915,
+      "group": "full",
+      "representatives": 308072,
+      "seed": 21
+    },
+    {
+      "count42": 10000,
+      "cut": 0.1252159396830513,
+      "group": "full",
+      "representatives": 308084,
+      "seed": 22
+    },
+    {
+      "count42": 10000,
+      "cut": 0.8762386777184299,
+      "group": "full",
+      "representatives": 308102,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 0.4006030214508296,
+      "group": "full",
+      "representatives": 308068,
+      "seed": 24
+    },
+    {
+      "count42": 408,
+      "cut": 5.40029827539046,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 25
+    },
+    {
+      "count42": 401,
+      "cut": 4.756664879705841,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 26
+    },
+    {
+      "count42": 10000,
+      "cut": 0.6477281392009211,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 27
+    },
+    {
+      "count42": 207,
+      "cut": 3.55483296409205,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 28
+    },
+    {
+      "count42": 231,
+      "cut": 4.122295074114547,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 29
+    },
+    {
+      "count42": 407,
+      "cut": 63.511625986172234,
+      "group": "full",
+      "representatives": 308081,
+      "seed": 30
+    },
+    {
+      "count42": 10000,
+      "cut": 4.941327335093292,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 1
+    },
+    {
+      "count42": 428,
+      "cut": 29.19688922683412,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 2
+    },
+    {
+      "count42": 391,
+      "cut": 28.65852572436637,
+      "group": "sep",
+      "representatives": 308064,
+      "seed": 3
+    },
+    {
+      "count42": 211,
+      "cut": 49.9466856778307,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 4
+    },
+    {
+      "count42": 410,
+      "cut": 25.63566677042759,
+      "group": "sep",
+      "representatives": 308077,
+      "seed": 5
+    },
+    {
+      "count42": 10000,
+      "cut": 6.3738788388877925,
+      "group": "sep",
+      "representatives": 308079,
+      "seed": 6
+    },
+    {
+      "count42": 343,
+      "cut": 28.773286769556623,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 7
+    },
+    {
+      "count42": 402,
+      "cut": 24.594449654077412,
+      "group": "sep",
+      "representatives": 308078,
+      "seed": 8
+    },
+    {
+      "count42": 10000,
+      "cut": 1.2977800053180495,
+      "group": "sep",
+      "representatives": 308073,
+      "seed": 9
+    },
+    {
+      "count42": 406,
+      "cut": 26.16761456074672,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 10
+    },
+    {
+      "count42": 365,
+      "cut": 33.62046872944434,
+      "group": "sep",
+      "representatives": 308109,
+      "seed": 11
+    },
+    {
+      "count42": 362,
+      "cut": 31.786247871438945,
+      "group": "sep",
+      "representatives": 308066,
+      "seed": 12
+    },
+    {
+      "count42": 411,
+      "cut": 25.97732877911987,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 13
+    },
+    {
+      "count42": 10000,
+      "cut": 2.203149011128458,
+      "group": "sep",
+      "representatives": 308072,
+      "seed": 14
+    },
+    {
+      "count42": 402,
+      "cut": 25.829459192123448,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 15
+    },
+    {
+      "count42": 10000,
+      "cut": 2.156770677959174,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 16
+    },
+    {
+      "count42": 407,
+      "cut": 30.30917112924145,
+      "group": "sep",
+      "representatives": 308076,
+      "seed": 17
+    },
+    {
+      "count42": 10000,
+      "cut": 3.455042886000947,
+      "group": "sep",
+      "representatives": 308079,
+      "seed": 18
+    },
+    {
+      "count42": 418,
+      "cut": 27.066027629125053,
+      "group": "sep",
+      "representatives": 308085,
+      "seed": 19
+    },
+    {
+      "count42": 10000,
+      "cut": 0.8315033028136323,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 20
+    },
+    {
+      "count42": 356,
+      "cut": 47.45630502682643,
+      "group": "sep",
+      "representatives": 308064,
+      "seed": 21
+    },
+    {
+      "count42": 254,
+      "cut": 63.49886336663814,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 22
+    },
+    {
+      "count42": 394,
+      "cut": 25.34286772972724,
+      "group": "sep",
+      "representatives": 308070,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 5.465006492360959,
+      "group": "sep",
+      "representatives": 308070,
+      "seed": 24
+    },
+    {
+      "count42": 423,
+      "cut": 30.522202716756645,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 25
+    },
+    {
+      "count42": 210,
+      "cut": 97.95426996405652,
+      "group": "sep",
+      "representatives": 308070,
+      "seed": 26
+    },
+    {
+      "count42": 293,
+      "cut": 30.05665726962513,
+      "group": "sep",
+      "representatives": 308080,
+      "seed": 27
+    },
+    {
+      "count42": 397,
+      "cut": 34.64526470161155,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 28
+    },
+    {
+      "count42": 417,
+      "cut": 26.161064826053718,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 29
+    },
+    {
+      "count42": 400,
+      "cut": 31.578936491453415,
+      "group": "sep",
+      "representatives": 308078,
+      "seed": 30
+    },
+    {
+      "count42": 422,
+      "cut": 30.615742563196214,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 1
+    },
+    {
+      "count42": 10000,
+      "cut": 1.1956483099291089,
+      "group": "isotropic",
+      "representatives": 308069,
+      "seed": 2
+    },
+    {
+      "count42": 10000,
+      "cut": 2.8945844385415422,
+      "group": "isotropic",
+      "representatives": 308069,
+      "seed": 3
+    },
+    {
+      "count42": 10000,
+      "cut": 0.897832912963857,
+      "group": "isotropic",
+      "representatives": 308076,
+      "seed": 4
+    },
+    {
+      "count42": 381,
+      "cut": 28.626489131753118,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 5
+    },
+    {
+      "count42": 253,
+      "cut": 39.70882987417515,
+      "group": "isotropic",
+      "representatives": 308067,
+      "seed": 6
+    },
+    {
+      "count42": 10000,
+      "cut": 1.7820740175789267,
+      "group": "isotropic",
+      "representatives": 308067,
+      "seed": 7
+    },
+    {
+      "count42": 415,
+      "cut": 34.14204143303114,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 8
+    },
+    {
+      "count42": 391,
+      "cut": 33.315455189256,
+      "group": "isotropic",
+      "representatives": 308071,
+      "seed": 9
+    },
+    {
+      "count42": 10000,
+      "cut": 1.1557902996045655,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 10
+    },
+    {
+      "count42": 10000,
+      "cut": 7.344627107120923,
+      "group": "isotropic",
+      "representatives": 308068,
+      "seed": 11
+    },
+    {
+      "count42": 420,
+      "cut": 33.73623874752181,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 12
+    },
+    {
+      "count42": 440,
+      "cut": 34.285014489253655,
+      "group": "isotropic",
+      "representatives": 308082,
+      "seed": 13
+    },
+    {
+      "count42": 376,
+      "cut": 32.54265984622585,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 14
+    },
+    {
+      "count42": 411,
+      "cut": 24.65878236394079,
+      "group": "isotropic",
+      "representatives": 308068,
+      "seed": 15
+    },
+    {
+      "count42": 10000,
+      "cut": 1.9505503288201762,
+      "group": "isotropic",
+      "representatives": 308070,
+      "seed": 16
+    },
+    {
+      "count42": 10000,
+      "cut": 1.8652376420750518,
+      "group": "isotropic",
+      "representatives": 308066,
+      "seed": 17
+    },
+    {
+      "count42": 350,
+      "cut": 52.76886109352263,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 18
+    },
+    {
+      "count42": 10000,
+      "cut": 1.8442735011774636,
+      "group": "isotropic",
+      "representatives": 308078,
+      "seed": 19
+    },
+    {
+      "count42": 404,
+      "cut": 38.38115859719992,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 20
+    },
+    {
+      "count42": 295,
+      "cut": 46.79352935024422,
+      "group": "isotropic",
+      "representatives": 308066,
+      "seed": 21
+    },
+    {
+      "count42": 427,
+      "cut": 32.48063412076221,
+      "group": "isotropic",
+      "representatives": 308067,
+      "seed": 22
+    },
+    {
+      "count42": 10000,
+      "cut": 1.112828619164271,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 1.4418566572031546,
+      "group": "isotropic",
+      "representatives": 308142,
+      "seed": 24
+    },
+    {
+      "count42": 424,
+      "cut": 42.21342180759656,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 25
+    },
+    {
+      "count42": 10000,
+      "cut": 1.3080673460241057,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 26
+    },
+    {
+      "count42": 438,
+      "cut": 29.813406990712096,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 27
+    },
+    {
+      "count42": 406,
+      "cut": 40.04911528325588,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 28
+    },
+    {
+      "count42": 10000,
+      "cut": 7.140170205206046,
+      "group": "isotropic",
+      "representatives": 308079,
+      "seed": 29
+    },
+    {
+      "count42": 433,
+      "cut": 31.473000713930816,
+      "group": "isotropic",
+      "representatives": 308080,
+      "seed": 30
+    }
+  ],
+  "rep_only": [
+    {
+      "count42": 4870,
+      "cut": 2.2613704797864562,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 1
+    },
+    {
+      "count42": 4118,
+      "cut": 32.318361436672774,
+      "group": "full",
+      "representatives": 308075,
+      "seed": 2
+    },
+    {
+      "count42": 5231,
+      "cut": 8.947452305824426,
+      "group": "full",
+      "representatives": 308090,
+      "seed": 3
+    },
+    {
+      "count42": 5097,
+      "cut": 7.274565401675327,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 4
+    },
+    {
+      "count42": 5311,
+      "cut": 1.5483724095727283,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 5
+    },
+    {
+      "count42": 5097,
+      "cut": 2.0307689210828324,
+      "group": "full",
+      "representatives": 308091,
+      "seed": 6
+    },
+    {
+      "count42": 4912,
+      "cut": 2.6356162397542375,
+      "group": "full",
+      "representatives": 308074,
+      "seed": 7
+    },
+    {
+      "count42": 5033,
+      "cut": 2.844202330324839,
+      "group": "full",
+      "representatives": 308126,
+      "seed": 8
+    },
+    {
+      "count42": 4790,
+      "cut": 1.2025756789945645,
+      "group": "full",
+      "representatives": 308343,
+      "seed": 9
+    },
+    {
+      "count42": 4613,
+      "cut": 22.831557045875535,
+      "group": "full",
+      "representatives": 308077,
+      "seed": 10
+    },
+    {
+      "count42": 4997,
+      "cut": 4.482456294697874,
+      "group": "full",
+      "representatives": 308070,
+      "seed": 11
+    },
+    {
+      "count42": 5003,
+      "cut": 2.436798318069445,
+      "group": "full",
+      "representatives": 308117,
+      "seed": 12
+    },
+    {
+      "count42": 5293,
+      "cut": 14.689372568109036,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 13
+    },
+    {
+      "count42": 4546,
+      "cut": 1.8657129884834491,
+      "group": "full",
+      "representatives": 308392,
+      "seed": 14
+    },
+    {
+      "count42": 5097,
+      "cut": 11.710933886746446,
+      "group": "full",
+      "representatives": 308067,
+      "seed": 15
+    },
+    {
+      "count42": 2563,
+      "cut": 36.110438664656286,
+      "group": "full",
+      "representatives": 308079,
+      "seed": 16
+    },
+    {
+      "count42": 5985,
+      "cut": 7.012265167102808,
+      "group": "full",
+      "representatives": 308069,
+      "seed": 17
+    },
+    {
+      "count42": 5013,
+      "cut": 8.152819353661437,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 18
+    },
+    {
+      "count42": 5116,
+      "cut": 3.3636885563401435,
+      "group": "full",
+      "representatives": 308094,
+      "seed": 19
+    },
+    {
+      "count42": 5234,
+      "cut": 3.6020065002990904,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 20
+    },
+    {
+      "count42": 4435,
+      "cut": 3.3079701566439237,
+      "group": "full",
+      "representatives": 308089,
+      "seed": 21
+    },
+    {
+      "count42": 5026,
+      "cut": 9.57023207998011,
+      "group": "full",
+      "representatives": 308086,
+      "seed": 22
+    },
+    {
+      "count42": 5124,
+      "cut": 2.8219596505173374,
+      "group": "full",
+      "representatives": 308077,
+      "seed": 23
+    },
+    {
+      "count42": 5019,
+      "cut": 10.156162998028062,
+      "group": "full",
+      "representatives": 308088,
+      "seed": 24
+    },
+    {
+      "count42": 5312,
+      "cut": 2.623841521886357,
+      "group": "full",
+      "representatives": 308112,
+      "seed": 25
+    },
+    {
+      "count42": 5025,
+      "cut": 2.3163411705410946,
+      "group": "full",
+      "representatives": 308072,
+      "seed": 26
+    },
+    {
+      "count42": 5063,
+      "cut": 11.966036130882372,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 27
+    },
+    {
+      "count42": 5018,
+      "cut": 0.8820958608765155,
+      "group": "full",
+      "representatives": 308423,
+      "seed": 28
+    },
+    {
+      "count42": 4435,
+      "cut": 1.577266875250948,
+      "group": "full",
+      "representatives": 308127,
+      "seed": 29
+    },
+    {
+      "count42": 2965,
+      "cut": 28.37251086988639,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 30
+    },
+    {
+      "count42": 5253,
+      "cut": 62.55695336097802,
+      "group": "sep",
+      "representatives": 308074,
+      "seed": 1
+    },
+    {
+      "count42": 5100,
+      "cut": 15.507796547306773,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 2
+    },
+    {
+      "count42": 5111,
+      "cut": 15.186930742722726,
+      "group": "sep",
+      "representatives": 308087,
+      "seed": 3
+    },
+    {
+      "count42": 2317,
+      "cut": 23.99051195877265,
+      "group": "sep",
+      "representatives": 308081,
+      "seed": 4
+    },
+    {
+      "count42": 4916,
+      "cut": 13.200428179042717,
+      "group": "sep",
+      "representatives": 308150,
+      "seed": 5
+    },
+    {
+      "count42": 5388,
+      "cut": 51.44105045348074,
+      "group": "sep",
+      "representatives": 308137,
+      "seed": 6
+    },
+    {
+      "count42": 5013,
+      "cut": 14.576491917858753,
+      "group": "sep",
+      "representatives": 308130,
+      "seed": 7
+    },
+    {
+      "count42": 5251,
+      "cut": 10.43122077034175,
+      "group": "sep",
+      "representatives": 308101,
+      "seed": 8
+    },
+    {
+      "count42": 5330,
+      "cut": 48.36634114348868,
+      "group": "sep",
+      "representatives": 308080,
+      "seed": 9
+    },
+    {
+      "count42": 4903,
+      "cut": 13.493412825542787,
+      "group": "sep",
+      "representatives": 308117,
+      "seed": 10
+    },
+    {
+      "count42": 5130,
+      "cut": 17.362873200875732,
+      "group": "sep",
+      "representatives": 308067,
+      "seed": 11
+    },
+    {
+      "count42": 5133,
+      "cut": 15.585143935748158,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 12
+    },
+    {
+      "count42": 5415,
+      "cut": 11.945340087135307,
+      "group": "sep",
+      "representatives": 308066,
+      "seed": 13
+    },
+    {
+      "count42": 5493,
+      "cut": 59.622413611246,
+      "group": "sep",
+      "representatives": 308087,
+      "seed": 14
+    },
+    {
+      "count42": 4753,
+      "cut": 13.69473707791581,
+      "group": "sep",
+      "representatives": 308101,
+      "seed": 15
+    },
+    {
+      "count42": 5341,
+      "cut": 51.881955018478685,
+      "group": "sep",
+      "representatives": 308069,
+      "seed": 16
+    },
+    {
+      "count42": 5105,
+      "cut": 14.399884108242558,
+      "group": "sep",
+      "representatives": 308066,
+      "seed": 17
+    },
+    {
+      "count42": 5498,
+      "cut": 53.12709197532226,
+      "group": "sep",
+      "representatives": 308066,
+      "seed": 18
+    },
+    {
+      "count42": 4906,
+      "cut": 12.701776898084976,
+      "group": "sep",
+      "representatives": 308064,
+      "seed": 19
+    },
+    {
+      "count42": 5499,
+      "cut": 49.44465987422549,
+      "group": "sep",
+      "representatives": 308106,
+      "seed": 20
+    },
+    {
+      "count42": 5151,
+      "cut": 13.659988108662041,
+      "group": "sep",
+      "representatives": 308257,
+      "seed": 21
+    },
+    {
+      "count42": 2542,
+      "cut": 31.835539209763965,
+      "group": "sep",
+      "representatives": 308125,
+      "seed": 22
+    },
+    {
+      "count42": 5240,
+      "cut": 11.185790931930288,
+      "group": "sep",
+      "representatives": 308095,
+      "seed": 23
+    },
+    {
+      "count42": 5318,
+      "cut": 55.7795927792017,
+      "group": "sep",
+      "representatives": 308105,
+      "seed": 24
+    },
+    {
+      "count42": 4747,
+      "cut": 15.350905702418078,
+      "group": "sep",
+      "representatives": 308110,
+      "seed": 25
+    },
+    {
+      "count42": 4564,
+      "cut": 30.211620758062818,
+      "group": "sep",
+      "representatives": 308082,
+      "seed": 26
+    },
+    {
+      "count42": 5315,
+      "cut": 14.95034958166946,
+      "group": "sep",
+      "representatives": 308066,
+      "seed": 27
+    },
+    {
+      "count42": 5075,
+      "cut": 11.316683104034311,
+      "group": "sep",
+      "representatives": 308112,
+      "seed": 28
+    },
+    {
+      "count42": 5561,
+      "cut": 10.793152397776963,
+      "group": "sep",
+      "representatives": 308077,
+      "seed": 29
+    },
+    {
+      "count42": 4940,
+      "cut": 18.47820304563593,
+      "group": "sep",
+      "representatives": 308108,
+      "seed": 30
+    },
+    {
+      "count42": 5294,
+      "cut": 13.093474328679056,
+      "group": "isotropic",
+      "representatives": 308065,
+      "seed": 1
+    },
+    {
+      "count42": 5446,
+      "cut": 71.14576149643185,
+      "group": "isotropic",
+      "representatives": 308133,
+      "seed": 2
+    },
+    {
+      "count42": 5184,
+      "cut": 54.2356714952151,
+      "group": "isotropic",
+      "representatives": 308173,
+      "seed": 3
+    },
+    {
+      "count42": 5431,
+      "cut": 71.62933438116211,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 4
+    },
+    {
+      "count42": 4858,
+      "cut": 8.548632702450352,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 5
+    },
+    {
+      "count42": 2136,
+      "cut": 21.728943464622002,
+      "group": "isotropic",
+      "representatives": 308079,
+      "seed": 6
+    },
+    {
+      "count42": 5226,
+      "cut": 58.96401221795773,
+      "group": "isotropic",
+      "representatives": 308071,
+      "seed": 7
+    },
+    {
+      "count42": 5296,
+      "cut": 15.725029799748484,
+      "group": "isotropic",
+      "representatives": 308071,
+      "seed": 8
+    },
+    {
+      "count42": 4923,
+      "cut": 15.51221664152519,
+      "group": "isotropic",
+      "representatives": 308069,
+      "seed": 9
+    },
+    {
+      "count42": 5168,
+      "cut": 72.69443942296482,
+      "group": "isotropic",
+      "representatives": 308066,
+      "seed": 10
+    },
+    {
+      "count42": 5108,
+      "cut": 62.26511707803463,
+      "group": "isotropic",
+      "representatives": 308087,
+      "seed": 11
+    },
+    {
+      "count42": 5284,
+      "cut": 15.071875055865306,
+      "group": "isotropic",
+      "representatives": 308192,
+      "seed": 12
+    },
+    {
+      "count42": 5032,
+      "cut": 16.915445179872865,
+      "group": "isotropic",
+      "representatives": 308073,
+      "seed": 13
+    },
+    {
+      "count42": 5038,
+      "cut": 15.435726602092656,
+      "group": "isotropic",
+      "representatives": 308068,
+      "seed": 14
+    },
+    {
+      "count42": 5350,
+      "cut": 9.159152174913363,
+      "group": "isotropic",
+      "representatives": 308104,
+      "seed": 15
+    },
+    {
+      "count42": 5449,
+      "cut": 78.86147020335036,
+      "group": "isotropic",
+      "representatives": 308272,
+      "seed": 16
+    },
+    {
+      "count42": 5128,
+      "cut": 75.49190677359607,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 17
+    },
+    {
+      "count42": 2718,
+      "cut": 27.800445074545273,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 18
+    },
+    {
+      "count42": 5241,
+      "cut": 67.16788163689785,
+      "group": "isotropic",
+      "representatives": 308082,
+      "seed": 19
+    },
+    {
+      "count42": 4933,
+      "cut": 18.957848491764622,
+      "group": "isotropic",
+      "representatives": 308083,
+      "seed": 20
+    },
+    {
+      "count42": 4952,
+      "cut": 13.728106395883298,
+      "group": "isotropic",
+      "representatives": 308385,
+      "seed": 21
+    },
+    {
+      "count42": 4975,
+      "cut": 14.698057484421804,
+      "group": "isotropic",
+      "representatives": 308075,
+      "seed": 22
+    },
+    {
+      "count42": 5393,
+      "cut": 82.07576297752082,
+      "group": "isotropic",
+      "representatives": 308099,
+      "seed": 23
+    },
+    {
+      "count42": 5425,
+      "cut": 84.28746645280572,
+      "group": "isotropic",
+      "representatives": 308071,
+      "seed": 24
+    },
+    {
+      "count42": 5338,
+      "cut": 19.90270664192149,
+      "group": "isotropic",
+      "representatives": 308206,
+      "seed": 25
+    },
+    {
+      "count42": 5458,
+      "cut": 75.77099472663426,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 26
+    },
+    {
+      "count42": 5012,
+      "cut": 13.47561722558235,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 27
+    },
+    {
+      "count42": 4974,
+      "cut": 19.179991647640108,
+      "group": "isotropic",
+      "representatives": 308117,
+      "seed": 28
+    },
+    {
+      "count42": 5190,
+      "cut": 79.18560581012137,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 29
+    },
+    {
+      "count42": 5353,
+      "cut": 14.668244111144471,
+      "group": "isotropic",
+      "representatives": 308072,
+      "seed": 30
+    }
+  ],
+  "stored": [
+    {
+      "count42": 300,
+      "cut": 7.497991263474535,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 1
+    },
+    {
+      "count42": 351,
+      "cut": 76.76152030130552,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 2
+    },
+    {
+      "count42": 10000,
+      "cut": 0.48877665196068354,
+      "group": "full",
+      "representatives": 308067,
+      "seed": 3
+    },
+    {
+      "count42": 10000,
+      "cut": 0.6066746513694561,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 4
+    },
+    {
+      "count42": 335,
+      "cut": 3.689067300968284,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 5
+    },
+    {
+      "count42": 393,
+      "cut": 4.494482724829137,
+      "group": "full",
+      "representatives": 308073,
+      "seed": 6
+    },
+    {
+      "count42": 240,
+      "cut": 8.068606209363697,
+      "group": "full",
+      "representatives": 308071,
+      "seed": 7
+    },
+    {
+      "count42": 407,
+      "cut": 6.154387454375923,
+      "group": "full",
+      "representatives": 308089,
+      "seed": 8
+    },
+    {
+      "count42": 22,
+      "cut": 6.165823578284325,
+      "group": "full",
+      "representatives": 308074,
+      "seed": 9
+    },
+    {
+      "count42": 358,
+      "cut": 65.9259751141218,
+      "group": "full",
+      "representatives": 308075,
+      "seed": 10
+    },
+    {
+      "count42": 10000,
+      "cut": 0.047688911009909685,
+      "group": "full",
+      "representatives": 308083,
+      "seed": 11
+    },
+    {
+      "count42": 10000,
+      "cut": 0.23600777449480012,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 12
+    },
+    {
+      "count42": 10000,
+      "cut": 2.0808388592346,
+      "group": "full",
+      "representatives": 308069,
+      "seed": 13
+    },
+    {
+      "count42": 390,
+      "cut": 3.4041017613314803,
+      "group": "full",
+      "representatives": 308064,
+      "seed": 14
+    },
+    {
+      "count42": 348,
+      "cut": 38.86249283764113,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 15
+    },
+    {
+      "count42": 422,
+      "cut": 59.8341117888291,
+      "group": "full",
+      "representatives": 308080,
+      "seed": 16
+    },
+    {
+      "count42": 9999,
+      "cut": 0.69248444467831,
+      "group": "full",
+      "representatives": 308065,
+      "seed": 17
+    },
+    {
+      "count42": 10000,
+      "cut": 0.39263874146203404,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 18
+    },
+    {
+      "count42": 9904,
+      "cut": 1.1058633656994057,
+      "group": "full",
+      "representatives": 308075,
+      "seed": 19
+    },
+    {
+      "count42": 397,
+      "cut": 8.11274078329054,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 20
+    },
+    {
+      "count42": 384,
+      "cut": 7.8209401600885915,
+      "group": "full",
+      "representatives": 308072,
+      "seed": 21
+    },
+    {
+      "count42": 10000,
+      "cut": 0.1252159396830513,
+      "group": "full",
+      "representatives": 308084,
+      "seed": 22
+    },
+    {
+      "count42": 10000,
+      "cut": 0.8762386777184299,
+      "group": "full",
+      "representatives": 308102,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 0.4006030214508296,
+      "group": "full",
+      "representatives": 308068,
+      "seed": 24
+    },
+    {
+      "count42": 400,
+      "cut": 5.40029827539046,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 25
+    },
+    {
+      "count42": 396,
+      "cut": 4.756664879705841,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 26
+    },
+    {
+      "count42": 10000,
+      "cut": 0.6477281392009211,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 27
+    },
+    {
+      "count42": 206,
+      "cut": 3.55483296409205,
+      "group": "full",
+      "representatives": 308063,
+      "seed": 28
+    },
+    {
+      "count42": 231,
+      "cut": 4.122295074114547,
+      "group": "full",
+      "representatives": 308066,
+      "seed": 29
+    },
+    {
+      "count42": 408,
+      "cut": 63.511625986172234,
+      "group": "full",
+      "representatives": 308081,
+      "seed": 30
+    },
+    {
+      "count42": 10000,
+      "cut": 4.941327335093292,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 1
+    },
+    {
+      "count42": 413,
+      "cut": 29.19688922683412,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 2
+    },
+    {
+      "count42": 379,
+      "cut": 28.65852572436637,
+      "group": "sep",
+      "representatives": 308064,
+      "seed": 3
+    },
+    {
+      "count42": 211,
+      "cut": 49.9466856778307,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 4
+    },
+    {
+      "count42": 396,
+      "cut": 25.63566677042759,
+      "group": "sep",
+      "representatives": 308077,
+      "seed": 5
+    },
+    {
+      "count42": 10000,
+      "cut": 6.3738788388877925,
+      "group": "sep",
+      "representatives": 308079,
+      "seed": 6
+    },
+    {
+      "count42": 328,
+      "cut": 28.773286769556623,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 7
+    },
+    {
+      "count42": 379,
+      "cut": 24.594449654077412,
+      "group": "sep",
+      "representatives": 308078,
+      "seed": 8
+    },
+    {
+      "count42": 10000,
+      "cut": 1.2977800053180495,
+      "group": "sep",
+      "representatives": 308073,
+      "seed": 9
+    },
+    {
+      "count42": 382,
+      "cut": 26.16761456074672,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 10
+    },
+    {
+      "count42": 357,
+      "cut": 33.62046872944434,
+      "group": "sep",
+      "representatives": 308109,
+      "seed": 11
+    },
+    {
+      "count42": 347,
+      "cut": 31.786247871438945,
+      "group": "sep",
+      "representatives": 308066,
+      "seed": 12
+    },
+    {
+      "count42": 393,
+      "cut": 25.97732877911987,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 13
+    },
+    {
+      "count42": 10000,
+      "cut": 2.203149011128458,
+      "group": "sep",
+      "representatives": 308072,
+      "seed": 14
+    },
+    {
+      "count42": 382,
+      "cut": 25.829459192123448,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 15
+    },
+    {
+      "count42": 10000,
+      "cut": 2.156770677959174,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 16
+    },
+    {
+      "count42": 390,
+      "cut": 30.30917112924145,
+      "group": "sep",
+      "representatives": 308076,
+      "seed": 17
+    },
+    {
+      "count42": 10000,
+      "cut": 3.455042886000947,
+      "group": "sep",
+      "representatives": 308079,
+      "seed": 18
+    },
+    {
+      "count42": 398,
+      "cut": 27.066027629125053,
+      "group": "sep",
+      "representatives": 308085,
+      "seed": 19
+    },
+    {
+      "count42": 10000,
+      "cut": 0.8315033028136323,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 20
+    },
+    {
+      "count42": 362,
+      "cut": 47.45630502682643,
+      "group": "sep",
+      "representatives": 308064,
+      "seed": 21
+    },
+    {
+      "count42": 252,
+      "cut": 63.49886336663814,
+      "group": "sep",
+      "representatives": 308063,
+      "seed": 22
+    },
+    {
+      "count42": 374,
+      "cut": 25.34286772972724,
+      "group": "sep",
+      "representatives": 308070,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 5.465006492360959,
+      "group": "sep",
+      "representatives": 308070,
+      "seed": 24
+    },
+    {
+      "count42": 406,
+      "cut": 30.522202716756645,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 25
+    },
+    {
+      "count42": 202,
+      "cut": 97.95426996405652,
+      "group": "sep",
+      "representatives": 308070,
+      "seed": 26
+    },
+    {
+      "count42": 284,
+      "cut": 30.05665726962513,
+      "group": "sep",
+      "representatives": 308080,
+      "seed": 27
+    },
+    {
+      "count42": 413,
+      "cut": 34.64526470161155,
+      "group": "sep",
+      "representatives": 308068,
+      "seed": 28
+    },
+    {
+      "count42": 402,
+      "cut": 26.161064826053718,
+      "group": "sep",
+      "representatives": 308065,
+      "seed": 29
+    },
+    {
+      "count42": 388,
+      "cut": 31.578936491453415,
+      "group": "sep",
+      "representatives": 308078,
+      "seed": 30
+    },
+    {
+      "count42": 405,
+      "cut": 30.615742563196214,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 1
+    },
+    {
+      "count42": 10000,
+      "cut": 1.1956483099291089,
+      "group": "isotropic",
+      "representatives": 308069,
+      "seed": 2
+    },
+    {
+      "count42": 10000,
+      "cut": 2.8945844385415422,
+      "group": "isotropic",
+      "representatives": 308069,
+      "seed": 3
+    },
+    {
+      "count42": 10000,
+      "cut": 0.897832912963857,
+      "group": "isotropic",
+      "representatives": 308076,
+      "seed": 4
+    },
+    {
+      "count42": 379,
+      "cut": 28.626489131753118,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 5
+    },
+    {
+      "count42": 256,
+      "cut": 39.70882987417515,
+      "group": "isotropic",
+      "representatives": 308067,
+      "seed": 6
+    },
+    {
+      "count42": 10000,
+      "cut": 1.7820740175789267,
+      "group": "isotropic",
+      "representatives": 308067,
+      "seed": 7
+    },
+    {
+      "count42": 401,
+      "cut": 34.14204143303114,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 8
+    },
+    {
+      "count42": 369,
+      "cut": 33.315455189256,
+      "group": "isotropic",
+      "representatives": 308071,
+      "seed": 9
+    },
+    {
+      "count42": 10000,
+      "cut": 1.1557902996045655,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 10
+    },
+    {
+      "count42": 10000,
+      "cut": 7.344627107120923,
+      "group": "isotropic",
+      "representatives": 308068,
+      "seed": 11
+    },
+    {
+      "count42": 396,
+      "cut": 33.73623874752181,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 12
+    },
+    {
+      "count42": 408,
+      "cut": 34.285014489253655,
+      "group": "isotropic",
+      "representatives": 308082,
+      "seed": 13
+    },
+    {
+      "count42": 352,
+      "cut": 32.54265984622585,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 14
+    },
+    {
+      "count42": 384,
+      "cut": 24.65878236394079,
+      "group": "isotropic",
+      "representatives": 308068,
+      "seed": 15
+    },
+    {
+      "count42": 10000,
+      "cut": 1.9505503288201762,
+      "group": "isotropic",
+      "representatives": 308070,
+      "seed": 16
+    },
+    {
+      "count42": 10000,
+      "cut": 1.8652376420750518,
+      "group": "isotropic",
+      "representatives": 308066,
+      "seed": 17
+    },
+    {
+      "count42": 348,
+      "cut": 52.76886109352263,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 18
+    },
+    {
+      "count42": 10000,
+      "cut": 1.8442735011774636,
+      "group": "isotropic",
+      "representatives": 308078,
+      "seed": 19
+    },
+    {
+      "count42": 390,
+      "cut": 38.38115859719992,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 20
+    },
+    {
+      "count42": 294,
+      "cut": 46.79352935024422,
+      "group": "isotropic",
+      "representatives": 308066,
+      "seed": 21
+    },
+    {
+      "count42": 399,
+      "cut": 32.48063412076221,
+      "group": "isotropic",
+      "representatives": 308067,
+      "seed": 22
+    },
+    {
+      "count42": 10000,
+      "cut": 1.112828619164271,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 23
+    },
+    {
+      "count42": 10000,
+      "cut": 1.4418566572031546,
+      "group": "isotropic",
+      "representatives": 308142,
+      "seed": 24
+    },
+    {
+      "count42": 406,
+      "cut": 42.21342180759656,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 25
+    },
+    {
+      "count42": 10000,
+      "cut": 1.3080673460241057,
+      "group": "isotropic",
+      "representatives": 308063,
+      "seed": 26
+    },
+    {
+      "count42": 409,
+      "cut": 29.813406990712096,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 27
+    },
+    {
+      "count42": 392,
+      "cut": 40.04911528325588,
+      "group": "isotropic",
+      "representatives": 308064,
+      "seed": 28
+    },
+    {
+      "count42": 10000,
+      "cut": 7.140170205206046,
+      "group": "isotropic",
+      "representatives": 308079,
+      "seed": 29
+    },
+    {
+      "count42": 406,
+      "cut": 31.473000713930816,
+      "group": "isotropic",
+      "representatives": 308080,
+      "seed": 30
+    }
+  ],
+  "uniform": [
+    {
+      "changes": 6064,
+      "count42": 3907,
+      "countI": 12318,
+      "countJ": 17296,
+      "cut": 7.521775013767182,
+      "group": "full",
+      "massJ": 0.525599230080843,
+      "near": 0,
+      "representatives": 308113,
+      "seed": 1
+    },
+    {
+      "changes": 8265,
+      "count42": 3084,
+      "countI": 9853,
+      "countJ": 17130,
+      "cut": 76.42372183020385,
+      "group": "full",
+      "massJ": 0.5179483443498611,
+      "near": 2,
+      "representatives": 308198,
+      "seed": 2
+    },
+    {
+      "changes": 2931,
+      "count42": 5414,
+      "countI": 17888,
+      "countJ": 15585,
+      "cut": 0.49246257872111865,
+      "group": "full",
+      "massJ": 0.4759892523288727,
+      "near": 0,
+      "representatives": 308078,
+      "seed": 3
+    },
+    {
+      "changes": 5147,
+      "count42": 4029,
+      "countI": 12785,
+      "countJ": 16960,
+      "cut": 0.6235287149934945,
+      "group": "full",
+      "massJ": 0.5167382806539536,
+      "near": 5,
+      "representatives": 308309,
+      "seed": 4
+    },
+    {
+      "changes": 2029,
+      "count42": 4800,
+      "countI": 15532,
+      "countJ": 17019,
+      "cut": 3.740777191642346,
+      "group": "full",
+      "massJ": 0.5210395604372025,
+      "near": 1,
+      "representatives": 308120,
+      "seed": 5
+    },
+    {
+      "changes": 4131,
+      "count42": 4391,
+      "countI": 14208,
+      "countJ": 17169,
+      "cut": 4.427489273599959,
+      "group": "full",
+      "massJ": 0.5202954579144716,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 6
+    },
+    {
+      "changes": 4651,
+      "count42": 4275,
+      "countI": 13663,
+      "countJ": 17300,
+      "cut": 8.050109505627333,
+      "group": "full",
+      "massJ": 0.5256132334470749,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 7
+    },
+    {
+      "changes": 4693,
+      "count42": 4350,
+      "countI": 13814,
+      "countJ": 17137,
+      "cut": 6.099542219397332,
+      "group": "full",
+      "massJ": 0.5201421082019806,
+      "near": 3,
+      "representatives": 308133,
+      "seed": 8
+    },
+    {
+      "changes": 3376,
+      "count42": 4491,
+      "countI": 14412,
+      "countJ": 17208,
+      "cut": 6.203160997234821,
+      "group": "full",
+      "massJ": 0.5249568819999695,
+      "near": 0,
+      "representatives": 308074,
+      "seed": 9
+    },
+    {
+      "changes": 5673,
+      "count42": 4291,
+      "countI": 13609,
+      "countJ": 16956,
+      "cut": 63.755071898905356,
+      "group": "full",
+      "massJ": 0.5123622491955757,
+      "near": 3,
+      "representatives": 308102,
+      "seed": 10
+    },
+    {
+      "changes": 1872,
+      "count42": 4995,
+      "countI": 16583,
+      "countJ": 16023,
+      "cut": 0.15461837836789105,
+      "group": "full",
+      "massJ": 0.4893825203180313,
+      "near": 0,
+      "representatives": 308064,
+      "seed": 11
+    },
+    {
+      "changes": 1200,
+      "count42": 4799,
+      "countI": 15572,
+      "countJ": 16216,
+      "cut": 0.1478770854183899,
+      "group": "full",
+      "massJ": 0.49628282338380814,
+      "near": 0,
+      "representatives": 308073,
+      "seed": 12
+    },
+    {
+      "changes": 5222,
+      "count42": 5909,
+      "countI": 19827,
+      "countJ": 15615,
+      "cut": 2.1007154448207674,
+      "group": "full",
+      "massJ": 0.4782814383506775,
+      "near": 1,
+      "representatives": 308198,
+      "seed": 13
+    },
+    {
+      "changes": 3547,
+      "count42": 4506,
+      "countI": 14693,
+      "countJ": 17284,
+      "cut": 3.349884346228831,
+      "group": "full",
+      "massJ": 0.5213900245726109,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 14
+    },
+    {
+      "changes": 9039,
+      "count42": 3274,
+      "countI": 10303,
+      "countJ": 16734,
+      "cut": 37.55664512938122,
+      "group": "full",
+      "massJ": 0.510076992213726,
+      "near": 0,
+      "representatives": 308069,
+      "seed": 15
+    },
+    {
+      "changes": 6356,
+      "count42": 3961,
+      "countI": 12547,
+      "countJ": 16973,
+      "cut": 58.7633446298148,
+      "group": "full",
+      "massJ": 0.5145320743322372,
+      "near": 0,
+      "representatives": 308132,
+      "seed": 16
+    },
+    {
+      "changes": 2898,
+      "count42": 5421,
+      "countI": 17900,
+      "countJ": 15612,
+      "cut": 0.6187995197180616,
+      "group": "full",
+      "massJ": 0.47602130472660065,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 17
+    },
+    {
+      "changes": 2655,
+      "count42": 5407,
+      "countI": 17860,
+      "countJ": 15615,
+      "cut": 0.38221312175296396,
+      "group": "full",
+      "massJ": 0.47685153782367706,
+      "near": 2,
+      "representatives": 308129,
+      "seed": 18
+    },
+    {
+      "changes": 6113,
+      "count42": 3750,
+      "countI": 11868,
+      "countJ": 17129,
+      "cut": 1.1272895362520658,
+      "group": "full",
+      "massJ": 0.5236205905675888,
+      "near": 1,
+      "representatives": 308419,
+      "seed": 19
+    },
+    {
+      "changes": 3993,
+      "count42": 4502,
+      "countI": 14396,
+      "countJ": 17213,
+      "cut": 8.054108343885407,
+      "group": "full",
+      "massJ": 0.5223099552094936,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 20
+    },
+    {
+      "changes": 4797,
+      "count42": 4206,
+      "countI": 13363,
+      "countJ": 17284,
+      "cut": 7.787319470065556,
+      "group": "full",
+      "massJ": 0.5237955115735531,
+      "near": 0,
+      "representatives": 308075,
+      "seed": 21
+    },
+    {
+      "changes": 4842,
+      "count42": 4367,
+      "countI": 14198,
+      "countJ": 16276,
+      "cut": 0.199002786361957,
+      "group": "full",
+      "massJ": 0.49760693311691284,
+      "near": 4,
+      "representatives": 308335,
+      "seed": 22
+    },
+    {
+      "changes": 1442,
+      "count42": 5077,
+      "countI": 16771,
+      "countJ": 15737,
+      "cut": 0.8416744720583237,
+      "group": "full",
+      "massJ": 0.4794793426990509,
+      "near": 1,
+      "representatives": 308081,
+      "seed": 23
+    },
+    {
+      "changes": 4795,
+      "count42": 5779,
+      "countI": 19293,
+      "countJ": 15688,
+      "cut": 0.4170313387267164,
+      "group": "full",
+      "massJ": 0.48018117249011993,
+      "near": 0,
+      "representatives": 308072,
+      "seed": 24
+    },
+    {
+      "changes": 4526,
+      "count42": 4313,
+      "countI": 13625,
+      "countJ": 17229,
+      "cut": 5.36361001582973,
+      "group": "full",
+      "massJ": 0.5223404299467802,
+      "near": 2,
+      "representatives": 308095,
+      "seed": 25
+    },
+    {
+      "changes": 4686,
+      "count42": 4422,
+      "countI": 14226,
+      "countJ": 17084,
+      "cut": 4.666810139512222,
+      "group": "full",
+      "massJ": 0.5190013647079468,
+      "near": 4,
+      "representatives": 308223,
+      "seed": 26
+    },
+    {
+      "changes": 5943,
+      "count42": 6137,
+      "countI": 20573,
+      "countJ": 15570,
+      "cut": 0.6006391579119865,
+      "group": "full",
+      "massJ": 0.475418284535408,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 27
+    },
+    {
+      "changes": 2642,
+      "count42": 4750,
+      "countI": 15300,
+      "countJ": 16748,
+      "cut": 3.438403054414078,
+      "group": "full",
+      "massJ": 0.5119360834360123,
+      "near": 5,
+      "representatives": 308066,
+      "seed": 28
+    },
+    {
+      "changes": 5574,
+      "count42": 3996,
+      "countI": 12620,
+      "countJ": 17148,
+      "cut": 4.124453260993603,
+      "group": "full",
+      "massJ": 0.5235467404127121,
+      "near": 3,
+      "representatives": 308348,
+      "seed": 29
+    },
+    {
+      "changes": 5963,
+      "count42": 4240,
+      "countI": 13470,
+      "countJ": 17111,
+      "cut": 64.11064337381548,
+      "group": "full",
+      "massJ": 0.5154669061303139,
+      "near": 0,
+      "representatives": 308092,
+      "seed": 30
+    },
+    {
+      "changes": 4362,
+      "count42": 4278,
+      "countI": 13584,
+      "countJ": 16832,
+      "cut": 4.4778699821302945,
+      "group": "sep",
+      "massJ": 0.5112774819135666,
+      "near": 7,
+      "representatives": 308676,
+      "seed": 1
+    },
+    {
+      "changes": 4759,
+      "count42": 4269,
+      "countI": 13573,
+      "countJ": 17224,
+      "cut": 29.126736387946803,
+      "group": "sep",
+      "massJ": 0.5230619609355927,
+      "near": 5,
+      "representatives": 308129,
+      "seed": 2
+    },
+    {
+      "changes": 4774,
+      "count42": 4247,
+      "countI": 13444,
+      "countJ": 17150,
+      "cut": 28.54175504166488,
+      "group": "sep",
+      "massJ": 0.5220324248075485,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 3
+    },
+    {
+      "changes": 6802,
+      "count42": 4028,
+      "countI": 12943,
+      "countJ": 16913,
+      "cut": 47.18920843041028,
+      "group": "sep",
+      "massJ": 0.5105997771024704,
+      "near": 0,
+      "representatives": 308073,
+      "seed": 4
+    },
+    {
+      "changes": 5253,
+      "count42": 4129,
+      "countI": 13134,
+      "countJ": 17281,
+      "cut": 25.457565363587577,
+      "group": "sep",
+      "massJ": 0.5244383215904236,
+      "near": 1,
+      "representatives": 308070,
+      "seed": 5
+    },
+    {
+      "changes": 5234,
+      "count42": 4028,
+      "countI": 12677,
+      "countJ": 16809,
+      "cut": 6.333174076281399,
+      "group": "sep",
+      "massJ": 0.5138047188520432,
+      "near": 0,
+      "representatives": 308174,
+      "seed": 6
+    },
+    {
+      "changes": 5034,
+      "count42": 4163,
+      "countI": 13194,
+      "countJ": 17198,
+      "cut": 28.571487298633436,
+      "group": "sep",
+      "massJ": 0.5225041061639786,
+      "near": 1,
+      "representatives": 308239,
+      "seed": 7
+    },
+    {
+      "changes": 4937,
+      "count42": 4192,
+      "countI": 13315,
+      "countJ": 17136,
+      "cut": 24.497068987137215,
+      "group": "sep",
+      "massJ": 0.5209100842475891,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 8
+    },
+    {
+      "changes": 6435,
+      "count42": 3879,
+      "countI": 12358,
+      "countJ": 16433,
+      "cut": 1.143685710813723,
+      "group": "sep",
+      "massJ": 0.5019291192293167,
+      "near": 0,
+      "representatives": 308076,
+      "seed": 9
+    },
+    {
+      "changes": 5290,
+      "count42": 4114,
+      "countI": 13174,
+      "countJ": 17278,
+      "cut": 25.88923775906175,
+      "group": "sep",
+      "massJ": 0.5250798165798187,
+      "near": 1,
+      "representatives": 308080,
+      "seed": 10
+    },
+    {
+      "changes": 5349,
+      "count42": 4055,
+      "countI": 12877,
+      "countJ": 17238,
+      "cut": 33.66758341257285,
+      "group": "sep",
+      "massJ": 0.5239084661006927,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 11
+    },
+    {
+      "changes": 5310,
+      "count42": 4117,
+      "countI": 12979,
+      "countJ": 17193,
+      "cut": 31.840039862710725,
+      "group": "sep",
+      "massJ": 0.5235079675912857,
+      "near": 2,
+      "representatives": 308237,
+      "seed": 12
+    },
+    {
+      "changes": 5030,
+      "count42": 4206,
+      "countI": 13354,
+      "countJ": 17220,
+      "cut": 25.82835324613331,
+      "group": "sep",
+      "massJ": 0.5232445150613785,
+      "near": 0,
+      "representatives": 308068,
+      "seed": 13
+    },
+    {
+      "changes": 5657,
+      "count42": 6034,
+      "countI": 20154,
+      "countJ": 15463,
+      "cut": 2.150736228898865,
+      "group": "sep",
+      "massJ": 0.47437961399555206,
+      "near": 0,
+      "representatives": 308116,
+      "seed": 14
+    },
+    {
+      "changes": 4748,
+      "count42": 4201,
+      "countI": 13271,
+      "countJ": 17141,
+      "cut": 25.751553193143213,
+      "group": "sep",
+      "massJ": 0.5206154733896255,
+      "near": 1,
+      "representatives": 308070,
+      "seed": 15
+    },
+    {
+      "changes": 4531,
+      "count42": 4173,
+      "countI": 13127,
+      "countJ": 16520,
+      "cut": 2.121704628040238,
+      "group": "sep",
+      "massJ": 0.5034731701016426,
+      "near": 0,
+      "representatives": 308137,
+      "seed": 16
+    },
+    {
+      "changes": 4713,
+      "count42": 4194,
+      "countI": 13274,
+      "countJ": 17061,
+      "cut": 30.257504104977013,
+      "group": "sep",
+      "massJ": 0.5188506096601486,
+      "near": 0,
+      "representatives": 308064,
+      "seed": 17
+    },
+    {
+      "changes": 4765,
+      "count42": 4147,
+      "countI": 13120,
+      "countJ": 16711,
+      "cut": 3.4100531276971098,
+      "group": "sep",
+      "massJ": 0.5085877999663353,
+      "near": 0,
+      "representatives": 308079,
+      "seed": 18
+    },
+    {
+      "changes": 5027,
+      "count42": 4177,
+      "countI": 13307,
+      "countJ": 17238,
+      "cut": 26.908377342735335,
+      "group": "sep",
+      "massJ": 0.522998183965683,
+      "near": 8,
+      "representatives": 308142,
+      "seed": 19
+    },
+    {
+      "changes": 6866,
+      "count42": 4595,
+      "countI": 14678,
+      "countJ": 15996,
+      "cut": 0.7437713674532,
+      "group": "sep",
+      "massJ": 0.48706650733947754,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 20
+    },
+    {
+      "changes": 5226,
+      "count42": 4730,
+      "countI": 15115,
+      "countJ": 16811,
+      "cut": 47.249930226266365,
+      "group": "sep",
+      "massJ": 0.5080933012068272,
+      "near": 0,
+      "representatives": 308241,
+      "seed": 21
+    },
+    {
+      "changes": 6379,
+      "count42": 4817,
+      "countI": 15333,
+      "countJ": 16876,
+      "cut": 61.788573556330455,
+      "group": "sep",
+      "massJ": 0.511232852935791,
+      "near": 1,
+      "representatives": 308131,
+      "seed": 22
+    },
+    {
+      "changes": 4515,
+      "count42": 4314,
+      "countI": 13681,
+      "countJ": 17146,
+      "cut": 25.23256027298323,
+      "group": "sep",
+      "massJ": 0.5212147533893585,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 23
+    },
+    {
+      "changes": 4350,
+      "count42": 4271,
+      "countI": 13602,
+      "countJ": 16802,
+      "cut": 5.009195924105148,
+      "group": "sep",
+      "massJ": 0.5110301077365875,
+      "near": 1,
+      "representatives": 308223,
+      "seed": 24
+    },
+    {
+      "changes": 4988,
+      "count42": 4150,
+      "countI": 13168,
+      "countJ": 17170,
+      "cut": 30.359487013039242,
+      "group": "sep",
+      "massJ": 0.5219914615154266,
+      "near": 0,
+      "representatives": 308066,
+      "seed": 25
+    },
+    {
+      "changes": 5351,
+      "count42": 5075,
+      "countI": 16160,
+      "countJ": 17069,
+      "cut": 97.37614795855231,
+      "group": "sep",
+      "massJ": 0.5184270064346492,
+      "near": 2,
+      "representatives": 308086,
+      "seed": 26
+    },
+    {
+      "changes": 5043,
+      "count42": 4169,
+      "countI": 13277,
+      "countJ": 17278,
+      "cut": 29.943401198312266,
+      "group": "sep",
+      "massJ": 0.5232177823781967,
+      "near": 2,
+      "representatives": 308063,
+      "seed": 27
+    },
+    {
+      "changes": 8719,
+      "count42": 3875,
+      "countI": 12248,
+      "countJ": 16459,
+      "cut": 29.847666546877036,
+      "group": "sep",
+      "massJ": 0.5013888701796532,
+      "near": 5,
+      "representatives": 308177,
+      "seed": 28
+    },
+    {
+      "changes": 5279,
+      "count42": 4074,
+      "countI": 12989,
+      "countJ": 17212,
+      "cut": 25.9525378818951,
+      "group": "sep",
+      "massJ": 0.5223851948976517,
+      "near": 0,
+      "representatives": 308072,
+      "seed": 29
+    },
+    {
+      "changes": 4710,
+      "count42": 4246,
+      "countI": 13502,
+      "countJ": 17208,
+      "cut": 31.440928370555316,
+      "group": "sep",
+      "massJ": 0.5220999270677567,
+      "near": 0,
+      "representatives": 308069,
+      "seed": 30
+    },
+    {
+      "changes": 5128,
+      "count42": 4155,
+      "countI": 13130,
+      "countJ": 17222,
+      "cut": 30.422561420890762,
+      "group": "isotropic",
+      "massJ": 0.5224395543336868,
+      "near": 0,
+      "representatives": 308064,
+      "seed": 1
+    },
+    {
+      "changes": 5932,
+      "count42": 5976,
+      "countI": 20000,
+      "countJ": 15496,
+      "cut": 1.0885772724292342,
+      "group": "isotropic",
+      "massJ": 0.4748825132846832,
+      "near": 0,
+      "representatives": 308079,
+      "seed": 2
+    },
+    {
+      "changes": 5498,
+      "count42": 5960,
+      "countI": 19951,
+      "countJ": 15525,
+      "cut": 2.8324050427675695,
+      "group": "isotropic",
+      "massJ": 0.47515566647052765,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 3
+    },
+    {
+      "changes": 5275,
+      "count42": 5125,
+      "countI": 17078,
+      "countJ": 15635,
+      "cut": 0.857820970669227,
+      "group": "isotropic",
+      "massJ": 0.4801141768693924,
+      "near": 1,
+      "representatives": 308171,
+      "seed": 4
+    },
+    {
+      "changes": 7664,
+      "count42": 3545,
+      "countI": 11141,
+      "countJ": 16829,
+      "cut": 27.373340131464623,
+      "group": "isotropic",
+      "massJ": 0.509812705218792,
+      "near": 0,
+      "representatives": 308109,
+      "seed": 5
+    },
+    {
+      "changes": 5684,
+      "count42": 4056,
+      "countI": 12806,
+      "countJ": 17032,
+      "cut": 38.1078700738538,
+      "group": "isotropic",
+      "massJ": 0.513936847448349,
+      "near": 3,
+      "representatives": 308130,
+      "seed": 6
+    },
+    {
+      "changes": 5513,
+      "count42": 4195,
+      "countI": 13249,
+      "countJ": 16306,
+      "cut": 1.6114669724185584,
+      "group": "isotropic",
+      "massJ": 0.4956848472356796,
+      "near": 1,
+      "representatives": 308074,
+      "seed": 7
+    },
+    {
+      "changes": 4946,
+      "count42": 4183,
+      "countI": 13425,
+      "countJ": 17267,
+      "cut": 34.048155023247,
+      "group": "isotropic",
+      "massJ": 0.5242099165916443,
+      "near": 8,
+      "representatives": 308074,
+      "seed": 8
+    },
+    {
+      "changes": 4797,
+      "count42": 4259,
+      "countI": 13563,
+      "countJ": 17234,
+      "cut": 33.21142645635182,
+      "group": "isotropic",
+      "massJ": 0.5224657654762268,
+      "near": 0,
+      "representatives": 308064,
+      "seed": 9
+    },
+    {
+      "changes": 6648,
+      "count42": 4948,
+      "countI": 16314,
+      "countJ": 15856,
+      "cut": 1.0506254492520541,
+      "group": "isotropic",
+      "massJ": 0.4831726849079132,
+      "near": 2,
+      "representatives": 308086,
+      "seed": 10
+    },
+    {
+      "changes": 4934,
+      "count42": 4061,
+      "countI": 12802,
+      "countJ": 16780,
+      "cut": 7.2423128976061,
+      "group": "isotropic",
+      "massJ": 0.510870173573494,
+      "near": 5,
+      "representatives": 308111,
+      "seed": 11
+    },
+    {
+      "changes": 4531,
+      "count42": 4383,
+      "countI": 13989,
+      "countJ": 17212,
+      "cut": 33.463953063884475,
+      "group": "isotropic",
+      "massJ": 0.5230223089456558,
+      "near": 3,
+      "representatives": 308203,
+      "seed": 12
+    },
+    {
+      "changes": 5124,
+      "count42": 4110,
+      "countI": 13046,
+      "countJ": 17210,
+      "cut": 34.05893527491413,
+      "group": "isotropic",
+      "massJ": 0.5226273089647293,
+      "near": 0,
+      "representatives": 308079,
+      "seed": 13
+    },
+    {
+      "changes": 3817,
+      "count42": 4611,
+      "countI": 14699,
+      "countJ": 17146,
+      "cut": 32.29047951163088,
+      "group": "isotropic",
+      "massJ": 0.5210787802934647,
+      "near": 3,
+      "representatives": 308215,
+      "seed": 14
+    },
+    {
+      "changes": 5300,
+      "count42": 4118,
+      "countI": 13170,
+      "countJ": 17154,
+      "cut": 24.37285117907754,
+      "group": "isotropic",
+      "massJ": 0.5210299044847488,
+      "near": 1,
+      "representatives": 308066,
+      "seed": 15
+    },
+    {
+      "changes": 5525,
+      "count42": 5976,
+      "countI": 19799,
+      "countJ": 15432,
+      "cut": 2.16499666356295,
+      "group": "isotropic",
+      "massJ": 0.4743041694164276,
+      "near": 3,
+      "representatives": 308111,
+      "seed": 16
+    },
+    {
+      "changes": 6269,
+      "count42": 3932,
+      "countI": 12328,
+      "countJ": 16427,
+      "cut": 1.8607984731832417,
+      "group": "isotropic",
+      "massJ": 0.5031937658786774,
+      "near": 0,
+      "representatives": 308069,
+      "seed": 17
+    },
+    {
+      "changes": 9549,
+      "count42": 2739,
+      "countI": 8630,
+      "countJ": 17081,
+      "cut": 50.872822984774885,
+      "group": "isotropic",
+      "massJ": 0.5154514312744141,
+      "near": 9,
+      "representatives": 308717,
+      "seed": 18
+    },
+    {
+      "changes": 4839,
+      "count42": 5785,
+      "countI": 19216,
+      "countJ": 15535,
+      "cut": 2.3125827070499616,
+      "group": "isotropic",
+      "massJ": 0.4776320904493332,
+      "near": 3,
+      "representatives": 308070,
+      "seed": 19
+    },
+    {
+      "changes": 4082,
+      "count42": 4569,
+      "countI": 14575,
+      "countJ": 17243,
+      "cut": 38.2130214304768,
+      "group": "isotropic",
+      "massJ": 0.5219489932060242,
+      "near": 0,
+      "representatives": 308065,
+      "seed": 20
+    },
+    {
+      "changes": 7396,
+      "count42": 3661,
+      "countI": 11458,
+      "countJ": 16922,
+      "cut": 45.3566888524262,
+      "group": "isotropic",
+      "massJ": 0.5121252685785294,
+      "near": 0,
+      "representatives": 308078,
+      "seed": 21
+    },
+    {
+      "changes": 5111,
+      "count42": 4170,
+      "countI": 13262,
+      "countJ": 17219,
+      "cut": 32.29863465279365,
+      "group": "isotropic",
+      "massJ": 0.5225852578878403,
+      "near": 3,
+      "representatives": 308418,
+      "seed": 22
+    },
+    {
+      "changes": 7258,
+      "count42": 4884,
+      "countI": 16136,
+      "countJ": 15742,
+      "cut": 0.941358530401472,
+      "group": "isotropic",
+      "massJ": 0.48372501134872437,
+      "near": 5,
+      "representatives": 308187,
+      "seed": 23
+    },
+    {
+      "changes": 7431,
+      "count42": 4297,
+      "countI": 13937,
+      "countJ": 16094,
+      "cut": 1.2830957132508614,
+      "group": "isotropic",
+      "massJ": 0.4906441271305084,
+      "near": 0,
+      "representatives": 308063,
+      "seed": 24
+    },
+    {
+      "changes": 5052,
+      "count42": 4171,
+      "countI": 13230,
+      "countJ": 17170,
+      "cut": 41.962952586127805,
+      "group": "isotropic",
+      "massJ": 0.5219117850065231,
+      "near": 3,
+      "representatives": 308093,
+      "seed": 25
+    },
+    {
+      "changes": 6193,
+      "count42": 4374,
+      "countI": 13936,
+      "countJ": 15955,
+      "cut": 1.1820347329641918,
+      "group": "isotropic",
+      "massJ": 0.4891521483659744,
+      "near": 1,
+      "representatives": 308082,
+      "seed": 26
+    },
+    {
+      "changes": 4206,
+      "count42": 4508,
+      "countI": 14302,
+      "countJ": 17162,
+      "cut": 29.734358086082963,
+      "group": "isotropic",
+      "massJ": 0.5222175046801567,
+      "near": 3,
+      "representatives": 308149,
+      "seed": 27
+    },
+    {
+      "changes": 5218,
+      "count42": 4118,
+      "countI": 13125,
+      "countJ": 17265,
+      "cut": 39.872436842946556,
+      "group": "isotropic",
+      "massJ": 0.5235174149274826,
+      "near": 1,
+      "representatives": 308074,
+      "seed": 28
+    },
+    {
+      "changes": 5286,
+      "count42": 5929,
+      "countI": 19879,
+      "countJ": 15561,
+      "cut": 7.201447180840584,
+      "group": "isotropic",
+      "massJ": 0.4780847728252411,
+      "near": 0,
+      "representatives": 308067,
+      "seed": 29
+    },
+    {
+      "changes": 4862,
+      "count42": 4252,
+      "countI": 13578,
+      "countJ": 17232,
+      "cut": 31.190133317041177,
+      "group": "isotropic",
+      "massJ": 0.5238709300756454,
+      "near": 1,
+      "representatives": 308071,
+      "seed": 30
+    }
+  ]
+}
