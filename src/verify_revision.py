@@ -11,7 +11,19 @@ def locate(name):
 def read(name):
     p=locate(name)
     return json.loads(gzip.decompress(p.read_bytes()) if name.endswith('.gz') else p.read_bytes())
+
+def normalize_lines(raw):
+    """Permit checkout CRLF while preserving literal escapes in JSON strings."""
+    return raw.replace(b'\r\n',b'\n')
+
+def check_normalization():
+    assert normalize_lines(b'a\r\nb\n')==b'a\nb\n'
+    assert normalize_lines(b'a\\r\\nb\n')==b'a\\r\\nb\n'
+    assert normalize_lines(b'a\rb')!=b'a\nb'
+    assert normalize_lines(b'a\r\nc')!=b'a\nb'
+
 def check(data=None):
+    check_normalization()
     def obj(n):
         if data is None:return read(n+'.gz' if n=='trajectories.json' else n)
         return json.loads((data/n).read_bytes())
@@ -73,7 +85,7 @@ def rebuild(strict):
             for n in names:
                 expected=gzip.decompress(locate(n+'.gz').read_bytes()) if n=='trajectories.json' else locate(n).read_bytes()
                 actual=(p/n).read_bytes()
-                if expected.replace(b'\\r\\n',b'\\n')!=actual.replace(b'\\r\\n',b'\\n'):
+                if normalize_lines(expected)!=normalize_lines(actual):
                     raise ValueError('Platform-specific raw output mismatch: '+n)
                 print(n,hashlib.sha256(actual).hexdigest())
             print('Matched nine complete artifacts.')
